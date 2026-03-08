@@ -1,0 +1,2195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>SAT Codex — Vocabulary</title>
+<style>
+/* ─── Design Tokens ─── */
+:root {
+  --navy:   #0f1b2d;
+  --navy2:  #1a2d44;
+  --navy3:  #243850;
+  --cream:  #f5f0e8;
+  --cream2: #ede7da;
+  --gold:   #c8a84b;
+  --gold2:  #e0c06e;
+  --text:   #1a1a1a;
+  --muted:  #6b7280;
+  --green:  #22c55e;
+  --red:    #ef4444;
+  --orange: #f97316;
+  --blue:   #3b82f6;
+
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --nav-h: 60px;
+  --header-h: 52px;
+  --radius: 12px;
+  --shadow: 0 2px 16px rgba(0,0,0,0.10);
+}
+
+/* ─── Reset ─── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  font-family: var(--font-sans);
+  background: var(--cream);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+button { cursor: pointer; border: none; background: none; font: inherit; }
+input, textarea { font: inherit; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+/* ─── Layout ─── */
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* ─── Header ─── */
+#app-header {
+  background: var(--navy);
+  color: var(--cream);
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  gap: 12px;
+  flex-shrink: 0;
+  z-index: 10;
+}
+#header-title {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+  flex: 1;
+}
+#btn-save {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 6px;
+  letter-spacing: 0.03em;
+}
+#btn-save:hover { background: var(--gold2); }
+
+/* ─── Banner ─── */
+#banner {
+  background: var(--navy2);
+  color: var(--cream);
+  font-size: 0.82rem;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+#banner.hidden { display: none; }
+#banner-load {
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+#banner-dismiss {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+/* ─── Views ─── */
+#views {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.view { display: none; padding: 16px 16px 24px; }
+.view.active { display: block; }
+
+/* ─── Bottom Nav ─── */
+#bottom-nav {
+  background: var(--navy);
+  height: var(--nav-h);
+  display: flex;
+  flex-shrink: 0;
+  border-top: 1px solid var(--navy3);
+}
+.nav-tab {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: #7a91a8;
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: color 0.15s;
+  padding: 6px 2px 10px;
+  min-height: 44px;
+}
+.nav-tab.active { color: var(--gold); }
+.nav-tab svg { width: 22px; height: 22px; }
+
+/* ─── Cards ─── */
+.card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+  margin-bottom: 12px;
+}
+.card-row { display: flex; align-items: center; gap: 10px; }
+
+/* ─── Headings ─── */
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+.label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+
+/* ─── Badges ─── */
+.badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 100px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.badge-new      { background: #e0e7ff; color: #4338ca; }
+.badge-learning { background: #fef3c7; color: #92400e; }
+.badge-reviewing{ background: #dbeafe; color: #1e40af; }
+.badge-mastered { background: #dcfce7; color: #166534; }
+
+/* ─── Buttons ─── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-height: 44px;
+  transition: opacity 0.15s;
+}
+.btn:active { opacity: 0.8; }
+.btn-primary { background: var(--navy); color: var(--cream); }
+.btn-gold { background: var(--gold); color: var(--navy); }
+.btn-outline { background: transparent; border: 2px solid var(--navy); color: var(--navy); }
+.btn-danger { background: var(--red); color: #fff; }
+.btn-full { width: 100%; }
+.btn-sm { padding: 6px 14px; font-size: 0.8rem; min-height: 36px; }
+
+/* ─── Inputs ─── */
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid var(--cream2);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #fff;
+  color: var(--text);
+  outline: none;
+  min-height: 44px;
+}
+.input:focus { border-color: var(--navy); }
+
+/* ─── Home View ─── */
+#home-greeting {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+#home-date { color: var(--muted); font-size: 0.82rem; margin-bottom: 20px; }
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.stat-box {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 14px 12px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+.stat-num {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--navy);
+  font-family: var(--font-serif);
+}
+.stat-label { font-size: 0.7rem; color: var(--muted); margin-top: 2px; text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* Progress ring */
+.ring-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 8px 0;
+}
+.ring-wrap svg { overflow: visible; }
+
+/* Mastery donut */
+#donut-wrap { display: flex; align-items: center; gap: 16px; }
+#donut-legend { flex: 1; }
+.legend-item { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 0.82rem; }
+.legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+
+/* Review queue */
+.queue-word {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--cream2);
+  cursor: pointer;
+}
+.queue-word:last-child { border-bottom: none; }
+.queue-word-name { font-family: var(--font-serif); font-size: 1rem; }
+.queue-word-def { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+
+/* ─── Study View ─── */
+#study-mode-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.mode-card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 16px 12px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: border-color 0.15s, transform 0.1s;
+  text-align: center;
+}
+.mode-card.selected { border-color: var(--navy); }
+.mode-card:active { transform: scale(0.97); }
+.mode-icon { font-size: 1.8rem; margin-bottom: 6px; }
+.mode-name { font-size: 0.85rem; font-weight: 600; color: var(--navy); }
+.mode-desc { font-size: 0.7rem; color: var(--muted); margin-top: 3px; }
+
+.filter-row { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+.chip {
+  padding: 5px 12px;
+  border-radius: 100px;
+  font-size: 0.78rem;
+  border: 1.5px solid var(--cream2);
+  background: #fff;
+  cursor: pointer;
+  color: var(--text);
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+}
+.chip.active { background: var(--navy); color: var(--cream); border-color: var(--navy); }
+
+/* ─── Flashcard ─── */
+#flashcard-view { padding: 16px; }
+.fc-progress-bar { height: 4px; background: var(--cream2); border-radius: 2px; margin-bottom: 16px; overflow: hidden; }
+.fc-progress-bar-fill { height: 100%; background: var(--gold); transition: width 0.3s; }
+.fc-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; color: var(--muted); font-size: 0.78rem; }
+
+.flashcard {
+  background: var(--navy);
+  color: var(--cream);
+  border-radius: 16px;
+  padding: 32px 24px 28px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+.flashcard:active { transform: scale(0.98); }
+.fc-word { font-family: var(--font-serif); font-size: 2rem; font-weight: 400; margin-bottom: 8px; }
+.fc-pos { font-size: 0.78rem; color: var(--gold); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 16px; }
+.fc-hint { font-size: 0.78rem; color: #7a91a8; }
+.fc-def { font-size: 0.95rem; line-height: 1.5; margin-bottom: 12px; }
+.fc-example { font-style: italic; font-size: 0.82rem; color: #aac; line-height: 1.4; margin-bottom: 16px; }
+.fc-tap-hint { position: absolute; bottom: 12px; right: 16px; font-size: 0.7rem; color: #4a6080; }
+
+.etymology-panel {
+  background: var(--navy2);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-top: 8px;
+  font-size: 0.82rem;
+}
+.etym-parts { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.etym-part { text-align: center; }
+.etym-affix { font-weight: 700; color: var(--gold); font-size: 0.9rem; }
+.etym-meaning { font-size: 0.65rem; color: #8aa; margin-top: 2px; }
+.etym-bridge { color: #b8c8d8; font-style: italic; font-size: 0.8rem; }
+
+.rating-row { display: flex; gap: 8px; }
+.btn-again  { flex: 1; background: #3d1a1a; color: #f87171; border: 1.5px solid #7f1d1d; min-height: 52px; border-radius: 10px; font-weight: 700; font-size: 0.85rem; }
+.btn-hard   { flex: 1; background: #3d2d1a; color: #fbbf24; border: 1.5px solid #7c4f1c; min-height: 52px; border-radius: 10px; font-weight: 700; font-size: 0.85rem; }
+.btn-good   { flex: 1; background: #1a3d2b; color: #4ade80; border: 1.5px solid #14532d; min-height: 52px; border-radius: 10px; font-weight: 700; font-size: 0.85rem; }
+.btn-easy   { flex: 1; background: #1a2d4a; color: #60a5fa; border: 1.5px solid #1e3a5f; min-height: 52px; border-radius: 10px; font-weight: 700; font-size: 0.85rem; }
+
+/* ─── Multiple Choice ─── */
+.mc-word { font-family: var(--font-serif); font-size: 1.8rem; color: var(--navy); text-align: center; margin: 20px 0 8px; }
+.mc-pos { text-align: center; color: var(--gold); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 24px; }
+.mc-choices { display: flex; flex-direction: column; gap: 10px; }
+.mc-choice {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 2px solid var(--cream2);
+  background: #fff;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  cursor: pointer;
+  text-align: left;
+  min-height: 52px;
+  transition: border-color 0.15s, background 0.15s;
+}
+.mc-choice:active { background: var(--cream2); }
+.mc-choice.correct { border-color: var(--green); background: #f0fdf4; }
+.mc-choice.wrong   { border-color: var(--red); background: #fef2f2; }
+.mc-choice.revealed { border-color: var(--green); background: #f0fdf4; }
+.mc-feedback { margin-top: 16px; font-size: 0.82rem; color: var(--muted); }
+
+/* ─── Session Summary ─── */
+.summary-stat { text-align: center; margin-bottom: 24px; }
+.summary-big { font-size: 3rem; font-family: var(--font-serif); color: var(--navy); }
+.summary-label { color: var(--muted); font-size: 0.82rem; }
+
+/* ─── Words View ─── */
+.word-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--cream2);
+  cursor: pointer;
+  gap: 10px;
+}
+.word-list-item:last-child { border-bottom: none; }
+.wli-word { font-family: var(--font-serif); font-size: 1rem; }
+.wli-pos { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; }
+.wli-def { font-size: 0.8rem; color: var(--muted); margin-top: 2px; max-width: 260px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ─── Word Detail ─── */
+.wd-word { font-family: var(--font-serif); font-size: 2.2rem; color: var(--navy); margin-bottom: 4px; }
+.wd-pos  { font-size: 0.8rem; color: var(--gold); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 16px; }
+.wd-def  { font-size: 1rem; line-height: 1.6; color: var(--text); margin-bottom: 16px; }
+.wd-example { font-style: italic; color: var(--muted); font-size: 0.88rem; line-height: 1.5; padding: 12px; background: var(--cream2); border-radius: 8px; margin-bottom: 16px; }
+.wd-synonyms { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+.synonym-chip { padding: 4px 10px; border-radius: 100px; background: var(--cream2); font-size: 0.8rem; cursor: pointer; min-height: 30px; display: flex; align-items: center; }
+.synonym-chip:hover { background: var(--navy); color: var(--cream); }
+.wd-sat-trap { padding: 10px 12px; background: #fef3c7; border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0; font-size: 0.82rem; color: #92400e; margin-bottom: 16px; }
+.wd-notes textarea { min-height: 80px; resize: vertical; }
+.wd-etym-panel {
+  background: var(--navy);
+  color: var(--cream);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.wd-etym-parts { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.wd-etym-part { text-align: center; flex: 1; min-width: 60px; }
+.wd-etym-affix { font-size: 1.1rem; font-weight: 700; color: var(--gold); }
+.wd-etym-type  { font-size: 0.6rem; color: #7a91a8; text-transform: uppercase; letter-spacing: 0.06em; }
+.wd-etym-meaning { font-size: 0.72rem; color: #aab8c8; margin-top: 2px; }
+.wd-etym-bridge { font-style: italic; color: #c0d0e0; font-size: 0.82rem; border-top: 1px solid var(--navy3); padding-top: 10px; }
+
+/* ─── Etymology View ─── */
+.morph-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+}
+.morph-card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 14px 12px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+.morph-card:active { transform: scale(0.97); }
+.morph-affix  { font-size: 1.1rem; font-weight: 700; color: var(--navy); font-family: var(--font-serif); }
+.morph-type   { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 4px; }
+.morph-meaning { font-size: 0.78rem; color: var(--text); line-height: 1.3; }
+.morph-tag { display: inline-block; font-size: 0.6rem; padding: 2px 6px; background: var(--cream2); border-radius: 4px; color: var(--muted); margin-top: 4px; }
+
+.morph-detail-affix { font-family: var(--font-serif); font-size: 2rem; color: var(--navy); }
+.morph-detail-type { color: var(--gold); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; }
+.morph-detail-meaning { font-size: 1rem; color: var(--text); margin-bottom: 16px; }
+.morph-examples { display: flex; flex-wrap: wrap; gap: 6px; }
+.morph-example { padding: 4px 10px; background: var(--navy); color: var(--cream); border-radius: 100px; font-size: 0.78rem; cursor: pointer; }
+
+/* Etymology Drill */
+.etym-drill-card {
+  background: var(--navy);
+  color: var(--cream);
+  border-radius: 16px;
+  padding: 32px 24px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+.drill-prompt { font-size: 0.82rem; color: #7a91a8; margin-bottom: 12px; }
+.drill-target { font-family: var(--font-serif); font-size: 2.5rem; color: var(--gold); }
+.drill-choices { display: flex; flex-direction: column; gap: 8px; }
+.drill-choice {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 2px solid var(--cream2);
+  background: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-align: left;
+  min-height: 48px;
+}
+.drill-choice.correct { border-color: var(--green); background: #f0fdf4; }
+.drill-choice.wrong   { border-color: var(--red); background: #fef2f2; }
+
+/* ─── Stats View ─── */
+.stat-section { margin-bottom: 24px; }
+.bar-chart { width: 100%; }
+.bar-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 0.78rem; }
+.bar-label { width: 80px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-track { flex: 1; background: var(--cream2); border-radius: 4px; height: 16px; overflow: hidden; }
+.bar-fill  { height: 100%; border-radius: 4px; background: var(--navy); transition: width 0.5s; }
+.bar-val { width: 36px; text-align: right; color: var(--muted); }
+
+/* ─── Modals ─── */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 100;
+  padding: 0;
+}
+.modal-overlay.center { align-items: center; padding: 20px; }
+.modal-overlay.hidden { display: none; }
+.modal {
+  background: var(--cream);
+  border-radius: 20px 20px 0 0;
+  padding: 24px 20px;
+  width: 100%;
+  max-width: 560px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+.modal-overlay.center .modal { border-radius: 20px; }
+.modal-title { font-family: var(--font-serif); font-size: 1.3rem; color: var(--navy); margin-bottom: 16px; }
+.modal-close { float: right; font-size: 1.5rem; color: var(--muted); background: none; cursor: pointer; }
+
+/* ─── First Launch ─── */
+#first-launch {
+  position: fixed; inset: 0;
+  background: var(--navy);
+  color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 24px;
+  text-align: center;
+  z-index: 200;
+}
+#first-launch.hidden { display: none; }
+#fl-logo { font-family: var(--font-serif); font-size: 2.2rem; color: var(--gold); margin-bottom: 8px; }
+#fl-sub { color: #7a91a8; font-size: 0.9rem; margin-bottom: 40px; }
+#fl-name-input {
+  background: var(--navy2);
+  border: 1.5px solid var(--navy3);
+  color: var(--cream);
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 14px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 16px;
+  outline: none;
+}
+#fl-name-input::placeholder { color: #4a6080; }
+#fl-name-input:focus { border-color: var(--gold); }
+
+/* ─── Lesson Selector ─── */
+.lesson-btn {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #fff;
+  border: 2px solid transparent;
+  text-align: left;
+  margin-bottom: 8px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+.lesson-btn.selected { border-color: var(--navy); }
+.lesson-name { font-weight: 600; font-size: 0.95rem; color: var(--navy); }
+.lesson-count { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
+
+/* ─── Misc ─── */
+.empty-state { text-align: center; padding: 40px 20px; color: var(--muted); }
+.empty-icon { font-size: 2.5rem; margin-bottom: 8px; }
+.divider { height: 1px; background: var(--cream2); margin: 16px 0; }
+.back-btn { display: flex; align-items: center; gap: 6px; color: var(--navy); font-size: 0.88rem; margin-bottom: 16px; cursor: pointer; min-height: 44px; }
+.back-btn svg { width: 16px; height: 16px; }
+.toast {
+  position: fixed; bottom: 80px; left: 50%;
+  transform: translateX(-50%);
+  background: var(--navy); color: var(--cream);
+  padding: 10px 20px; border-radius: 100px;
+  font-size: 0.82rem;
+  z-index: 300;
+  white-space: nowrap;
+  box-shadow: var(--shadow);
+  transition: opacity 0.3s;
+}
+.hidden { display: none !important; }
+
+/* Loading spinner */
+.spinner {
+  width: 32px; height: 32px;
+  border: 3px solid var(--cream2);
+  border-top-color: var(--navy);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  margin: 40px auto;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<!-- First Launch Overlay -->
+<div id="first-launch">
+  <div id="fl-logo">SAT Codex</div>
+  <div id="fl-sub">Vocabulary for the Digital SAT</div>
+  <label for="fl-name-input" style="color:#7a91a8;font-size:0.82rem;margin-bottom:8px;">What's your name?</label>
+  <input id="fl-name-input" type="text" placeholder="Enter your name" maxlength="30" autocomplete="off">
+  <button class="btn btn-gold" style="width:100%;max-width:320px;" onclick="APP.firstLaunchSubmit()">Start Studying →</button>
+</div>
+
+<!-- Main App -->
+<div id="app">
+  <header id="app-header">
+    <span id="header-title">SAT Codex</span>
+    <button id="btn-save" onclick="APP.saveProgress()" title="Save progress file">
+      <svg viewBox="0 0 20 20" fill="currentColor" width="14" height="14"><path d="M13 2H4a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V7l-5-5zm-1 1v4h-5V3H5v14h10V8h-3zM9 3h1v3H9V3z"/></svg>
+      Save
+    </button>
+  </header>
+
+  <div id="banner">
+    <span>Load your progress file to sync from another device</span>
+    <label id="banner-load">
+      Load file
+      <input type="file" accept=".json" style="display:none" onchange="APP.importProgress(this)">
+    </label>
+    <button id="banner-dismiss" onclick="APP.dismissBanner()">×</button>
+  </div>
+
+  <div id="views">
+    <!-- ═══ HOME VIEW ═══ -->
+    <div class="view" id="view-home">
+      <div id="home-greeting">Good morning</div>
+      <div id="home-date"></div>
+
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-num" id="stat-streak">0</div>
+          <div class="stat-label">Day Streak 🔥</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="stat-mastered">0</div>
+          <div class="stat-label">Mastered</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="stat-today">0</div>
+          <div class="stat-label">Studied Today</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="stat-total">0</div>
+          <div class="stat-label">Total Words</div>
+        </div>
+      </div>
+
+      <!-- Goal ring -->
+      <div class="card" style="text-align:center;padding:20px 16px;">
+        <div class="label" style="margin-bottom:10px;">Daily Goal Progress</div>
+        <div class="ring-wrap">
+          <svg id="goal-ring" width="100" height="100" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="40" fill="none" stroke="#e5e7eb" stroke-width="10"/>
+            <circle id="goal-ring-fill" cx="50" cy="50" r="40" fill="none" stroke="#c8a84b" stroke-width="10"
+              stroke-dasharray="251.2" stroke-dashoffset="251.2"
+              stroke-linecap="round" transform="rotate(-90 50 50)"/>
+            <text id="goal-ring-text" x="50" y="50" text-anchor="middle" dominant-baseline="middle"
+              font-size="18" font-family="Georgia,serif" fill="#0f1b2d">0/10</text>
+          </svg>
+        </div>
+        <button class="btn btn-primary" style="margin-top:8px;" onclick="APP.navigate('study')">Start Studying</button>
+      </div>
+
+      <!-- Mastery breakdown -->
+      <div class="card">
+        <div class="label" style="margin-bottom:12px;">Word Mastery</div>
+        <div id="donut-wrap">
+          <svg id="donut-svg" width="90" height="90" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="38" fill="none" stroke="#e5e7eb" stroke-width="18"/>
+            <circle id="donut-mastered"  cx="50" cy="50" r="38" fill="none" stroke="#16a34a" stroke-width="18" stroke-dasharray="238.8" stroke-dashoffset="238.8" stroke-linecap="butt" transform="rotate(-90 50 50)"/>
+            <circle id="donut-reviewing" cx="50" cy="50" r="38" fill="none" stroke="#3b82f6" stroke-width="18" stroke-dasharray="238.8" stroke-dashoffset="238.8" stroke-linecap="butt" transform="rotate(-90 50 50)"/>
+            <circle id="donut-learning"  cx="50" cy="50" r="38" fill="none" stroke="#f59e0b" stroke-width="18" stroke-dasharray="238.8" stroke-dashoffset="238.8" stroke-linecap="butt" transform="rotate(-90 50 50)"/>
+          </svg>
+          <div id="donut-legend"></div>
+        </div>
+      </div>
+
+      <!-- Review queue -->
+      <div class="card">
+        <div class="label" style="margin-bottom:10px;">Words to Review</div>
+        <div id="review-queue"></div>
+        <button class="btn btn-outline btn-sm" style="margin-top:10px;width:100%;" onclick="APP.navigate('study')">Study Weak Words</button>
+      </div>
+    </div>
+
+    <!-- ═══ STUDY VIEW ═══ -->
+    <div class="view" id="view-study">
+      <div id="study-setup">
+        <h2 class="section-title">Study Mode</h2>
+
+        <!-- Lesson select -->
+        <div class="label" style="margin-bottom:8px;">Lesson</div>
+        <div id="lesson-list" style="margin-bottom:16px;"></div>
+
+        <!-- Mode select -->
+        <div class="label" style="margin-bottom:8px;">Mode</div>
+        <div id="study-mode-grid">
+          <div class="mode-card selected" data-mode="flashcard" onclick="APP.selectMode(this)">
+            <div class="mode-icon">🃏</div>
+            <div class="mode-name">Flashcard</div>
+            <div class="mode-desc">Flip & self-rate</div>
+          </div>
+          <div class="mode-card" data-mode="multiple_choice" onclick="APP.selectMode(this)">
+            <div class="mode-icon">🎯</div>
+            <div class="mode-name">Multiple Choice</div>
+            <div class="mode-desc">Pick the definition</div>
+          </div>
+          <div class="mode-card" data-mode="fill_blank" onclick="APP.selectMode(this)">
+            <div class="mode-icon">✏️</div>
+            <div class="mode-name">Fill in Blank</div>
+            <div class="mode-desc">Complete the sentence</div>
+          </div>
+          <div class="mode-card" data-mode="context_clues" onclick="APP.selectMode(this)">
+            <div class="mode-icon">📖</div>
+            <div class="mode-name">Context Clues</div>
+            <div class="mode-desc">Infer from text</div>
+          </div>
+          <div class="mode-card" data-mode="synonym" onclick="APP.selectMode(this)">
+            <div class="mode-icon">🔗</div>
+            <div class="mode-name">Synonym Match</div>
+            <div class="mode-desc">Find the match</div>
+          </div>
+          <div class="mode-card" data-mode="etymology" onclick="APP.selectMode(this)">
+            <div class="mode-icon">🔤</div>
+            <div class="mode-name">Etymology Drill</div>
+            <div class="mode-desc">Know your roots</div>
+          </div>
+        </div>
+
+        <!-- Filter -->
+        <div class="label" style="margin-bottom:8px;">Word Filter</div>
+        <div class="filter-row" id="word-filter-row">
+          <button class="chip active" data-filter="all" onclick="APP.selectFilter(this)">All words</button>
+          <button class="chip" data-filter="new" onclick="APP.selectFilter(this)">New only</button>
+          <button class="chip" data-filter="weak" onclick="APP.selectFilter(this)">Weak (score &lt; 50)</button>
+          <button class="chip" data-filter="not-mastered" onclick="APP.selectFilter(this)">Not mastered</button>
+        </div>
+
+        <!-- Session length -->
+        <div class="label" style="margin-bottom:8px;margin-top:12px;">Session Length</div>
+        <div class="filter-row" id="session-length-row">
+          <button class="chip" data-len="10" onclick="APP.selectLen(this)">10</button>
+          <button class="chip active" data-len="20" onclick="APP.selectLen(this)">20</button>
+          <button class="chip" data-len="30" onclick="APP.selectLen(this)">30</button>
+        </div>
+
+        <button class="btn btn-primary btn-full" style="margin-top:20px;" onclick="APP.startSession()">Start →</button>
+      </div>
+
+      <!-- Flashcard session (injected dynamically) -->
+      <div id="session-area" class="hidden"></div>
+    </div>
+
+    <!-- ═══ WORDS VIEW ═══ -->
+    <div class="view" id="view-words">
+      <input class="input" id="word-search" type="search" placeholder="Search words…" oninput="APP.filterWords(this.value)" style="margin-bottom:12px;">
+
+      <div class="filter-row" style="margin-bottom:12px;">
+        <button class="chip active" data-wf="all" onclick="APP.setWordFilter(this)">All</button>
+        <button class="chip" data-wf="new" onclick="APP.setWordFilter(this)">New</button>
+        <button class="chip" data-wf="learning" onclick="APP.setWordFilter(this)">Learning</button>
+        <button class="chip" data-wf="reviewing" onclick="APP.setWordFilter(this)">Reviewing</button>
+        <button class="chip" data-wf="mastered" onclick="APP.setWordFilter(this)">Mastered</button>
+      </div>
+
+      <div id="word-list-lesson-select" style="margin-bottom:12px;"></div>
+      <div id="word-count" class="label" style="margin-bottom:8px;"></div>
+      <div id="word-list"></div>
+      <div id="word-list-loader" class="spinner hidden"></div>
+    </div>
+
+    <!-- ═══ WORD DETAIL VIEW ═══ -->
+    <div class="view" id="view-word-detail">
+      <button class="back-btn" onclick="APP.goBack()">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+        Back
+      </button>
+      <div id="word-detail-content"></div>
+    </div>
+
+    <!-- ═══ ETYMOLOGY VIEW ═══ -->
+    <div class="view" id="view-etymology">
+      <div id="etym-browser">
+        <h2 class="section-title">Morpheme Library</h2>
+        <input class="input" id="etym-search" type="search" placeholder="Search morphemes…" oninput="APP.filterMorphemes(this.value)" style="margin-bottom:12px;">
+        <div class="filter-row" id="etym-type-filter">
+          <button class="chip active" data-et="all" onclick="APP.setEtymType(this)">All</button>
+          <button class="chip" data-et="prefix" onclick="APP.setEtymType(this)">Prefixes</button>
+          <button class="chip" data-et="root" onclick="APP.setEtymType(this)">Roots</button>
+          <button class="chip" data-et="suffix" onclick="APP.setEtymType(this)">Suffixes</button>
+        </div>
+        <div style="margin:10px 0 4px;" class="label" id="etym-count"></div>
+        <div id="etym-drill-btn-wrap" style="margin-bottom:12px;">
+          <button class="btn btn-gold btn-sm" onclick="APP.startEtymDrill()">⚡ Drill Mode</button>
+        </div>
+        <div id="morph-grid" class="morph-grid"></div>
+      </div>
+
+      <div id="etym-detail" class="hidden">
+        <button class="back-btn" onclick="APP.showEtymBrowser()">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+          All Morphemes
+        </button>
+        <div id="etym-detail-content"></div>
+      </div>
+
+      <div id="etym-drill-area" class="hidden">
+        <button class="back-btn" onclick="APP.showEtymBrowser()">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+          Back
+        </button>
+        <div id="etym-drill-content"></div>
+      </div>
+    </div>
+
+    <!-- ═══ STATS VIEW ═══ -->
+    <div class="view" id="view-stats">
+      <h2 class="section-title">Your Stats</h2>
+
+      <!-- Summary boxes -->
+      <div class="stat-grid" style="margin-bottom:16px;">
+        <div class="stat-box"><div class="stat-num" id="stats-sessions">0</div><div class="stat-label">Sessions</div></div>
+        <div class="stat-box"><div class="stat-num" id="stats-accuracy">—</div><div class="stat-label">Accuracy</div></div>
+      </div>
+
+      <!-- Mastery breakdown bar -->
+      <div class="card stat-section">
+        <div class="label" style="margin-bottom:10px;">Mastery Breakdown</div>
+        <div id="mastery-bars"></div>
+      </div>
+
+      <!-- Weakest words -->
+      <div class="card stat-section">
+        <div class="label" style="margin-bottom:10px;">Weakest Words (top 20)</div>
+        <div id="weakest-words"></div>
+      </div>
+
+      <!-- Semantic group breakdown -->
+      <div class="card stat-section">
+        <div class="label" style="margin-bottom:10px;">Semantic Group Scores</div>
+        <div id="tag-breakdown"></div>
+      </div>
+
+      <!-- Settings -->
+      <div class="card">
+        <div class="label" style="margin-bottom:10px;">Settings</div>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+          <span style="font-size:0.9rem;">Daily goal (words)</span>
+          <input type="number" id="daily-goal-input" min="5" max="50" value="10" class="input" style="width:70px;text-align:center;" onchange="APP.setDailyGoal(this.value)">
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;">
+          <span style="font-size:0.9rem;">Name</span>
+          <input type="text" id="name-input" class="input" style="width:160px;" placeholder="Your name" onblur="APP.setName(this.value)">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Nav -->
+  <nav id="bottom-nav">
+    <button class="nav-tab active" data-view="home" onclick="APP.navigate('home')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12L5 10M5 10L12 3L19 10M5 10V20A1 1 0 006 21H9M19 10L21 12M19 10V20A1 1 0 0118 21H15M9 21V15A1 1 0 0110 14H14A1 1 0 0115 15V21M9 21H15"/></svg>
+      Home
+    </button>
+    <button class="nav-tab" data-view="study" onclick="APP.navigate('study')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12l3 3 5-5"/></svg>
+      Study
+    </button>
+    <button class="nav-tab" data-view="words" onclick="APP.navigate('words')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>
+      Words
+    </button>
+    <button class="nav-tab" data-view="etymology" onclick="APP.navigate('etymology')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9l-7-7z"/><path d="M13 2v7h7"/></svg>
+      Etymology
+    </button>
+    <button class="nav-tab" data-view="stats" onclick="APP.navigate('stats')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+      Stats
+    </button>
+  </nav>
+</div>
+
+<!-- Hidden file input for progress import -->
+<input type="file" id="progress-file-input" accept=".json" style="display:none" onchange="APP.importProgress(this)">
+
+<!-- Toast notification -->
+<div id="toast" class="toast hidden"></div>
+
+<!-- Word bank data injected here -->
+<!-- WORD_BANK_DATA -->
+
+<script>
+// ─────────────────────────────────────────────────────────────
+// SAT Codex — main application script
+// ─────────────────────────────────────────────────────────────
+
+const APP = (() => {
+  // ── Constants ──
+  const LS = {
+    PROFILE:  'sat_codex_profile',
+    PROGRESS: 'sat_codex_progress',
+    SESSIONS: 'sat_codex_sessions',
+    BANNER:   'sat_codex_banner_dismissed',
+  };
+  const WEIGHTS    = [0.40, 0.25, 0.15, 0.10, 0.10];
+  const VAL        = { correct:100, easy:100, hard:50, again:0, incorrect:0 };
+  const TAG_LABELS = {
+    'negation':'Negation','movement':'Movement','speech':'Speech',
+    'knowledge':'Knowledge','good-bad':'Good / Bad','feeling':'Feeling',
+    'time':'Time','size':'Size','life-body':'Life & Body','light':'Light',
+    'together-apart':'Together / Apart','law-power':'Law & Power',
+    'states':'States','actions':'Actions',
+  };
+
+  // ── State ──
+  let profile   = { name: '', daily_goal: 10, created_at: null };
+  let progress  = {};   // id → WordProgress
+  let sessions  = [];   // Session[]
+  let loadedBanks = {}; // source → word[]
+  let morphemes = null; // loaded once
+
+  // Study session state
+  let session = {
+    words: [], idx: 0, mode: null, results: [],
+    started_at: null, correct: 0, source: null,
+    id: null, ended: false,
+  };
+
+  // UI state
+  let currentView   = 'home';
+  let currentFilter = 'all';
+  let wordListFilter = 'all';
+  let wordListLesson = null;
+  let wordListSearch = '';
+  let etymTypeFilter = 'all';
+  let etymSearch    = '';
+  let selectedMode  = 'flashcard';
+  let selectedLen   = 20;
+  let selectedLesson = null;
+  let _returnView   = null;
+  let _returnWordId = null;
+  let _fcFlipped    = false;
+  let _mcAnswered   = false;
+  let _drillIdx     = 0;
+  let _drillWords   = [];
+  let _drillAnswered = false;
+  let _etymDrillList = [];
+  let _etimDrillIdx  = 0;
+  let _etmDrillAnswered = false;
+  let _fsHandle     = null; // FileSystemFileHandle for Chrome direct save
+
+  // ── localStorage helpers ──
+  function lsGet(key, def) {
+    try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : def; }
+    catch { return def; }
+  }
+  function lsSet(key, val) {
+    try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+  }
+
+  // ── UUID v4 (session ids) ──
+  function uuid4() {
+    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, c => {
+      const r = Math.random()*16|0;
+      return (c==='x'?r:(r&0x3|0x8)).toString(16);
+    });
+  }
+
+  // ── Mastery ──
+  function computeScore(recent) {
+    if (!recent || recent.length === 0) return 0;
+    let sum = 0, wSum = 0;
+    recent.forEach((r, i) => {
+      const w = WEIGHTS[i] || 0;
+      const v = VAL[r];
+      if (v !== undefined) { sum += w * v; wSum += w; }
+    });
+    return wSum > 0 ? Math.round(sum / wSum) : 0;
+  }
+
+  function computeStatus(score) {
+    if (score >= 80) return 'mastered';
+    if (score >= 50) return 'reviewing';
+    if (score >= 20) return 'learning';
+    return 'new';
+  }
+
+  function getProgress(id) {
+    return progress[id] || {
+      status: 'new', mastery_score: 0,
+      correct_count: 0, attempt_count: 0,
+      recent_results: [], notes: '',
+      first_seen_at: null, last_seen_at: null, mastered_at: null,
+    };
+  }
+
+  function recordResult(wordId, result) {
+    if (result === 'skipped') return;
+    const p = getProgress(wordId);
+    const now = new Date().toISOString();
+    if (!p.first_seen_at) p.first_seen_at = now;
+    p.last_seen_at = now;
+    p.attempt_count++;
+    if (result === 'correct' || result === 'easy') p.correct_count++;
+    p.recent_results = [result, ...p.recent_results].slice(0, 5);
+    const newScore  = computeScore(p.recent_results);
+    const newStatus = computeStatus(newScore);
+    if (newStatus === 'mastered' && p.status !== 'mastered') p.mastered_at = now;
+    p.mastery_score = newScore;
+    p.status = newStatus;
+    progress[wordId] = p;
+    saveProgressLS();
+  }
+
+  function saveProgressLS() {
+    lsSet(LS.PROGRESS, progress);
+    lsSet(LS.SESSIONS, sessions);
+  }
+
+  // ── Bank loading ──
+  function loadBank(source) {
+    if (loadedBanks[source]) return loadedBanks[source];
+    const el = document.getElementById(`bank-${source}`);
+    if (!el) return [];
+    try {
+      if (!el._parsed) el._parsed = JSON.parse(el.textContent);
+      loadedBanks[source] = el._parsed;
+      return el._parsed;
+    } catch { return []; }
+  }
+
+  function loadMorphemes() {
+    if (morphemes) return morphemes;
+    const el = document.getElementById('morphemes');
+    if (!el) return [];
+    try { morphemes = JSON.parse(el.textContent); } catch { morphemes = []; }
+    return morphemes;
+  }
+
+  function allSources() {
+    return Array.from(document.querySelectorAll('script[type="application/json"][id^="bank-"]'))
+      .map(el => el.id.replace('bank-', '')).sort();
+  }
+
+  function allWords() {
+    const sources = allSources();
+    const all = [];
+    sources.forEach(s => loadBank(s).forEach(w => all.push(w)));
+    return all;
+  }
+
+  function bankWordCount(source) {
+    return loadBank(source).length;
+  }
+
+  // ── First launch ──
+  function checkFirstLaunch() {
+    profile = lsGet(LS.PROFILE, null);
+    if (!profile || !profile.name) {
+      document.getElementById('first-launch').classList.remove('hidden');
+    } else {
+      document.getElementById('first-launch').classList.add('hidden');
+      loadAll();
+    }
+  }
+
+  function firstLaunchSubmit() {
+    const name = document.getElementById('fl-name-input').value.trim();
+    if (!name) { document.getElementById('fl-name-input').focus(); return; }
+    profile = { name, daily_goal: 10, created_at: new Date().toISOString() };
+    lsSet(LS.PROFILE, profile);
+    document.getElementById('first-launch').classList.add('hidden');
+    loadAll();
+  }
+
+  function loadAll() {
+    progress = lsGet(LS.PROGRESS, {});
+    sessions = lsGet(LS.SESSIONS, []);
+    closeUnclosedSessions();
+    renderBanner();
+    navigate('home');
+  }
+
+  function closeUnclosedSessions() {
+    sessions = sessions.map(s => {
+      if (s.started_at && !s.ended_at) {
+        return { ...s, ended_at: s.started_at, duration_sec: 0 };
+      }
+      return s;
+    });
+    lsSet(LS.SESSIONS, sessions);
+  }
+
+  // ── Banner ──
+  function renderBanner() {
+    const dismissed = lsGet(LS.BANNER, false);
+    const banner = document.getElementById('banner');
+    if (dismissed) { banner.classList.add('hidden'); return; }
+    // Only show if there IS existing progress in localStorage (returning user)
+    const hasProgress = Object.keys(progress).length > 0;
+    if (!hasProgress) { banner.classList.add('hidden'); }
+  }
+
+  function dismissBanner() {
+    lsSet(LS.BANNER, true);
+    document.getElementById('banner').classList.add('hidden');
+  }
+
+  // ── Navigation ──
+  function navigate(view, opts = {}) {
+    if (opts.returnTo) { _returnView = opts.returnTo; _returnWordId = opts.returnWordId || null; }
+    else if (view !== 'word-detail') { _returnView = null; _returnWordId = null; }
+
+    document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+    document.getElementById(`view-${view}`).classList.add('active');
+    document.querySelectorAll('.nav-tab').forEach(t => {
+      t.classList.toggle('active', t.dataset.view === view);
+    });
+    currentView = view;
+
+    // View-specific render
+    if (view === 'home') renderHome();
+    else if (view === 'study') renderStudySetup();
+    else if (view === 'words') renderWordList();
+    else if (view === 'etymology') renderEtymology();
+    else if (view === 'stats') renderStats();
+  }
+
+  function goBack() {
+    if (_returnView) navigate(_returnView);
+    else navigate('words');
+  }
+
+  // ── HOME ──
+  function renderHome() {
+    const name = profile.name || 'Student';
+    const hour = new Date().getHours();
+    const greeting = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
+    document.getElementById('home-greeting').textContent = `${greeting}, ${name}`;
+    document.getElementById('home-date').textContent = new Date().toLocaleDateString('en-US', {weekday:'long',month:'long',day:'numeric'});
+
+    const words = allWords();
+    const total = words.length;
+    const masteredCount   = words.filter(w => (progress[w.id]||{}).status === 'mastered').length;
+    const studiedToday    = Object.values(progress).filter(p => {
+      if (!p.last_seen_at) return false;
+      return new Date(p.last_seen_at).toDateString() === new Date().toDateString();
+    }).length;
+    const streak = computeStreak();
+
+    document.getElementById('stat-streak').textContent  = streak;
+    document.getElementById('stat-mastered').textContent = masteredCount;
+    document.getElementById('stat-today').textContent   = studiedToday;
+    document.getElementById('stat-total').textContent   = total;
+
+    // Goal ring
+    const goal = profile.daily_goal || 10;
+    const pct  = Math.min(1, studiedToday / goal);
+    const circ = 2 * Math.PI * 40;
+    document.getElementById('goal-ring-fill').setAttribute('stroke-dashoffset', circ * (1 - pct));
+    document.getElementById('goal-ring-text').textContent = `${studiedToday}/${goal}`;
+
+    // Mastery donut
+    renderDonut(words);
+
+    // Review queue
+    renderReviewQueue(words);
+  }
+
+  function computeStreak() {
+    const days = new Set(sessions
+      .filter(s => s.started_at)
+      .map(s => new Date(s.started_at).toDateString()));
+    let streak = 0;
+    const d = new Date();
+    while (days.has(d.toDateString())) {
+      streak++;
+      d.setDate(d.getDate() - 1);
+    }
+    return streak;
+  }
+
+  function renderDonut(words) {
+    const total = words.length;
+    if (total === 0) return;
+    const counts = { new:0, learning:0, reviewing:0, mastered:0 };
+    words.forEach(w => {
+      const s = (progress[w.id]||{}).status || 'new';
+      counts[s] = (counts[s]||0) + 1;
+    });
+    const circ = 2 * Math.PI * 38; // 238.76
+    const colors = { mastered:'#16a34a', reviewing:'#3b82f6', learning:'#f59e0b', new:'#e5e7eb' };
+    const order  = ['mastered','reviewing','learning','new'];
+    let offset = 0;
+    order.forEach(status => {
+      const frac = counts[status] / total;
+      const dash = frac * circ;
+      const el = document.getElementById(`donut-${status}`);
+      if (!el) return;
+      el.setAttribute('stroke-dasharray', `${dash} ${circ - dash}`);
+      el.setAttribute('stroke-dashoffset', -offset + circ/4 * 0 - circ * 0.25);
+      // Adjust via rotate transform
+      const angle = -90 + (offset / circ) * 360;
+      el.setAttribute('transform', `rotate(${angle} 50 50)`);
+      offset += dash;
+    });
+
+    const legend = document.getElementById('donut-legend');
+    legend.innerHTML = order.map(s =>
+      `<div class="legend-item">
+        <div class="legend-dot" style="background:${colors[s]}"></div>
+        <span>${s.charAt(0).toUpperCase()+s.slice(1)}: <strong>${counts[s]}</strong></span>
+      </div>`
+    ).join('');
+  }
+
+  function renderReviewQueue(words) {
+    const queue = words
+      .filter(w => { const s=(progress[w.id]||{}).status; return s==='learning'||s==='reviewing'; })
+      .sort((a,b) => {
+        const at = (progress[a.id]||{}).last_seen_at || '';
+        const bt = (progress[b.id]||{}).last_seen_at || '';
+        return at < bt ? -1 : 1;
+      })
+      .slice(0, 20);
+    const total = words.filter(w => { const s=(progress[w.id]||{}).status; return s==='learning'||s==='reviewing'; }).length;
+    const wrap = document.getElementById('review-queue');
+    if (queue.length === 0) {
+      wrap.innerHTML = '<div class="empty-state" style="padding:16px 0;"><div>No words due for review</div></div>';
+      return;
+    }
+    wrap.innerHTML = queue.map(w =>
+      `<div class="queue-word" onclick="APP.showWordDetail('${w.id}')">
+        <div>
+          <div class="queue-word-name">${w.word}</div>
+          <div class="queue-word-def">${truncate(w.definition,60)}</div>
+        </div>
+        <span class="badge badge-${(progress[w.id]||{}).status||'new'}">${(progress[w.id]||{}).status||'new'}</span>
+      </div>`
+    ).join('') + (total>20 ? `<div style="font-size:0.78rem;color:var(--muted);padding:8px 0;">20 of ${total} due</div>` : '');
+  }
+
+  // ── STUDY SETUP ──
+  function renderStudySetup() {
+    // Show setup, hide session
+    document.getElementById('study-setup').classList.remove('hidden');
+    document.getElementById('session-area').classList.add('hidden');
+
+    // Lesson list
+    const sources = allSources();
+    const ll = document.getElementById('lesson-list');
+    ll.innerHTML = sources.map(s =>
+      `<button class="lesson-btn ${selectedLesson===s?'selected':''}" data-source="${s}" onclick="APP.selectLesson(this)">
+        <div class="lesson-name">${s}</div>
+        <div class="lesson-count">${bankWordCount(s)} words</div>
+      </button>`
+    ).join('');
+    if (!selectedLesson && sources.length) { selectedLesson = sources[0]; ll.querySelector('.lesson-btn').classList.add('selected'); }
+  }
+
+  function selectLesson(el) {
+    document.querySelectorAll('.lesson-btn').forEach(b => b.classList.remove('selected'));
+    el.classList.add('selected');
+    selectedLesson = el.dataset.source;
+  }
+
+  function selectMode(el) {
+    document.querySelectorAll('.mode-card').forEach(c => c.classList.remove('selected'));
+    el.classList.add('selected');
+    selectedMode = el.dataset.mode;
+  }
+
+  function selectFilter(el) {
+    document.querySelectorAll('#word-filter-row .chip').forEach(c => c.classList.remove('active'));
+    el.classList.add('active');
+    currentFilter = el.dataset.filter;
+  }
+
+  function selectLen(el) {
+    document.querySelectorAll('#session-length-row .chip').forEach(c => c.classList.remove('active'));
+    el.classList.add('active');
+    selectedLen = parseInt(el.dataset.len);
+  }
+
+  function buildWordList() {
+    const source = selectedLesson;
+    if (!source) { toast('Please select a lesson'); return null; }
+    let words = loadBank(source);
+    // Apply filter
+    if (currentFilter === 'new') words = words.filter(w => ((progress[w.id]||{}).status||'new') === 'new');
+    else if (currentFilter === 'weak') words = words.filter(w => ((progress[w.id]||{}).mastery_score||0) < 50);
+    else if (currentFilter === 'not-mastered') words = words.filter(w => ((progress[w.id]||{}).status||'new') !== 'mastered');
+
+    if (words.length === 0) { toast('No words match that filter'); return null; }
+    // Shuffle and cap
+    return shuffle(words).slice(0, selectedLen);
+  }
+
+  function startSession() {
+    if (selectedMode === 'etymology') { startEtymDrill(); navigate('etymology'); return; }
+
+    const words = buildWordList();
+    if (!words) return;
+
+    // For synonym mode, drop words with no synonyms
+    let wl = words;
+    if (selectedMode === 'synonym') {
+      wl = words.filter(w => w.synonyms && w.synonyms.length > 0);
+      if (wl.length < 4) { toast('Not enough words with synonyms — using flashcard mode'); selectedMode = 'flashcard'; wl = words; }
+    }
+    if (selectedMode === 'multiple_choice' || selectedMode === 'fill_blank' || selectedMode === 'context_clues') {
+      const bank = loadBank(selectedLesson);
+      if (bank.length < 4) { toast('Not enough words for this mode — switched to flashcard'); selectedMode = 'flashcard'; }
+    }
+
+    session = {
+      words: wl, idx: 0, mode: selectedMode, results: [],
+      started_at: new Date().toISOString(), correct: 0,
+      source: selectedLesson, id: uuid4(), ended: false,
+    };
+
+    sessions.push({
+      id: session.id, mode: selectedMode, started_at: session.started_at,
+      ended_at: null, words_studied: 0, correct_count: 0, duration_sec: 0,
+    });
+    saveProgressLS();
+
+    document.getElementById('study-setup').classList.add('hidden');
+    document.getElementById('session-area').classList.remove('hidden');
+    renderSessionCard();
+  }
+
+  // ── SESSION ──
+  function renderSessionCard() {
+    if (session.idx >= session.words.length) { endSession(); return; }
+    const w = session.words[session.idx];
+    const mode = session.mode;
+    _fcFlipped = false; _mcAnswered = false;
+
+    if (mode === 'flashcard') renderFlashcard(w);
+    else if (mode === 'multiple_choice') renderMultipleChoice(w, 'definition');
+    else if (mode === 'fill_blank') renderFillBlank(w);
+    else if (mode === 'context_clues') renderContextClues(w);
+    else if (mode === 'synonym') renderSynonymMatch(w);
+    else renderFlashcard(w);
+  }
+
+  function progressBar() {
+    const pct = (session.idx / session.words.length) * 100;
+    return `<div class="fc-progress-bar"><div class="fc-progress-bar-fill" style="width:${pct}%"></div></div>`;
+  }
+
+  function sessionMeta() {
+    return `<div class="fc-meta">
+      <span>${session.idx + 1} / ${session.words.length}</span>
+      <span>${session.correct} correct</span>
+      <button onclick="APP.endSession()" style="color:var(--muted);font-size:0.78rem;">End session</button>
+    </div>`;
+  }
+
+  function etymPanel(w) {
+    if (!w.morpheme_breakdown || !w.morpheme_breakdown.parts || w.morpheme_breakdown.parts.length === 0) return '';
+    const parts = w.morpheme_breakdown.parts.map(p =>
+      `<div class="etym-part"><div class="etym-affix">${esc(p.affix)}</div><div class="etym-meaning">${esc(p.meaning)}</div></div>`
+    ).join('<span style="color:#4a6080;align-self:center;">+</span>');
+    const bridge = w.morpheme_breakdown.bridge || '';
+    return `<div class="etymology-panel">
+      <div class="etym-parts">${parts}</div>
+      ${bridge ? `<div class="etym-bridge">"${esc(bridge)}"</div>` : ''}
+    </div>`;
+  }
+
+  // ── Flashcard ──
+  function renderFlashcard(w) {
+    const area = document.getElementById('session-area');
+    area.innerHTML = `
+      ${progressBar()}
+      ${sessionMeta()}
+      <div class="flashcard" id="fc-card" onclick="APP.flipCard()">
+        <div class="fc-word">${esc(w.word)}</div>
+        <div class="fc-pos">${w.pos || ''}</div>
+        <div class="fc-hint">Tap to reveal definition</div>
+        <span class="fc-tap-hint">tap to flip ↩</span>
+      </div>
+      <div id="fc-back-content" class="hidden" style="margin-bottom:12px;">
+        ${etymPanel(w)}
+        ${w.sat_trap ? `<div style="padding:8px 10px;background:#fef3c7;border-radius:8px;font-size:0.78rem;color:#92400e;margin-top:8px;">⚠️ SAT Trap: ${esc(w.sat_trap)}</div>` : ''}
+      </div>
+      <div id="fc-rating" class="rating-row hidden">
+        <button class="btn-again" onclick="APP.rateCard('again')">Again</button>
+        <button class="btn-hard"  onclick="APP.rateCard('hard')">Hard</button>
+        <button class="btn-good"  onclick="APP.rateCard('correct')">Good</button>
+        <button class="btn-easy"  onclick="APP.rateCard('easy')">Easy</button>
+      </div>
+      <button onclick="APP.showWordDetail('${w.id}')" style="width:100%;margin-top:8px;color:var(--muted);font-size:0.78rem;padding:8px;" data-return="study">
+        View full detail →
+      </button>`;
+    _fcFlipped = false;
+  }
+
+  function flipCard() {
+    if (_fcFlipped) return;
+    _fcFlipped = true;
+    const w = session.words[session.idx];
+    const card = document.getElementById('fc-card');
+    card.innerHTML = `
+      <div class="fc-word">${esc(w.word)}</div>
+      <div class="fc-pos">${w.pos || ''}</div>
+      <div class="fc-def">${esc(w.definition)}</div>
+      ${w.example ? `<div class="fc-example">"${esc(w.example)}"</div>` : ''}`;
+    document.getElementById('fc-back-content').classList.remove('hidden');
+    document.getElementById('fc-rating').classList.remove('hidden');
+  }
+
+  function rateCard(result) {
+    recordResult(session.words[session.idx].id, result);
+    if (result === 'correct' || result === 'easy') session.correct++;
+    session.results.push(result);
+    session.idx++;
+    renderSessionCard();
+  }
+
+  // ── Multiple Choice ──
+  function getDistractors(correct, bank) {
+    const pool = bank.filter(w => w.id !== correct.id && w.definition && w.definition.trim());
+    // Prefer same tags
+    const tagged = pool.filter(w => w.tags && correct.tags && w.tags.some(t => correct.tags.includes(t)));
+    const candidates = shuffle([...tagged, ...pool.filter(w => !tagged.includes(w))]);
+    return candidates.slice(0, 3);
+  }
+
+  function renderMultipleChoice(w, type) {
+    const bank = loadBank(session.source);
+    const distractors = getDistractors(w, bank);
+    const choices = shuffle([
+      { text: w.definition, correct: true },
+      ...distractors.map(d => ({ text: d.definition, correct: false })),
+    ]);
+
+    const area = document.getElementById('session-area');
+    area.innerHTML = `
+      ${progressBar()}
+      ${sessionMeta()}
+      <div class="mc-word">${esc(w.word)}</div>
+      <div class="mc-pos">${w.pos || ''}</div>
+      <div class="mc-choices" id="mc-choices">
+        ${choices.map((c,i) =>
+          `<button class="mc-choice" data-correct="${c.correct}" onclick="APP.answerMC(this,'${w.id}')">${esc(c.text)}</button>`
+        ).join('')}
+      </div>
+      <div id="mc-feedback" class="mc-feedback"></div>
+      <button onclick="APP.showWordDetail('${w.id}')" style="margin-top:8px;color:var(--muted);font-size:0.78rem;width:100%;padding:8px;" data-return="study">
+        View full detail →
+      </button>`;
+  }
+
+  function answerMC(el, wordId) {
+    if (_mcAnswered) return;
+    _mcAnswered = true;
+    const isCorrect = el.dataset.correct === 'true';
+    el.classList.add(isCorrect ? 'correct' : 'wrong');
+    if (!isCorrect) {
+      document.querySelectorAll('.mc-choice[data-correct="true"]').forEach(b => b.classList.add('revealed'));
+    }
+    recordResult(wordId, isCorrect ? 'correct' : 'incorrect');
+    if (isCorrect) session.correct++;
+    session.results.push(isCorrect ? 'correct' : 'incorrect');
+
+    const w = session.words[session.idx];
+    document.getElementById('mc-feedback').innerHTML = `
+      ${etymPanel(w)}
+      <button class="btn btn-primary" style="margin-top:12px;width:100%;" onclick="APP.nextCard()">
+        ${session.idx + 1 < session.words.length ? 'Next →' : 'Finish'}
+      </button>`;
+  }
+
+  // ── Fill in Blank ──
+  function renderFillBlank(w) {
+    if (!w.example || !w.example.trim()) {
+      session.idx++;
+      renderSessionCard();
+      return;
+    }
+    const blanked = w.example.replace(new RegExp(`\\b${w.word}\\b`, 'gi'), '_______');
+    const bank = loadBank(session.source);
+    const distractors = getDistractors(w, bank);
+    const choices = shuffle([w.word, ...distractors.map(d => d.word)]);
+
+    const area = document.getElementById('session-area');
+    area.innerHTML = `
+      ${progressBar()}
+      ${sessionMeta()}
+      <div class="card" style="background:var(--navy);color:var(--cream);font-style:italic;font-size:1rem;line-height:1.6;margin-bottom:16px;padding:20px;">
+        "${esc(blanked)}"
+      </div>
+      <div class="label" style="margin-bottom:8px;">Which word fits?</div>
+      <div class="mc-choices" id="mc-choices">
+        ${choices.map(c =>
+          `<button class="mc-choice" data-correct="${c===w.word}" data-word="${esc(c)}" onclick="APP.answerFB(this,'${w.id}')">${esc(c)}</button>`
+        ).join('')}
+      </div>
+      <div id="mc-feedback" class="mc-feedback"></div>`;
+  }
+
+  function answerFB(el, wordId) {
+    if (_mcAnswered) return;
+    _mcAnswered = true;
+    const isCorrect = el.dataset.correct === 'true';
+    el.classList.add(isCorrect ? 'correct' : 'wrong');
+    if (!isCorrect) {
+      document.querySelectorAll('.mc-choice[data-correct="true"]').forEach(b => b.classList.add('revealed'));
+    }
+    recordResult(wordId, isCorrect ? 'correct' : 'incorrect');
+    if (isCorrect) session.correct++;
+    session.results.push(isCorrect ? 'correct' : 'incorrect');
+    const w = session.words[session.idx];
+    document.getElementById('mc-feedback').innerHTML = `
+      <div style="margin-top:10px;font-size:0.88rem;color:var(--muted);">${esc(w.definition)}</div>
+      ${etymPanel(w)}
+      <button class="btn btn-primary" style="margin-top:12px;width:100%;" onclick="APP.nextCard()">
+        ${session.idx + 1 < session.words.length ? 'Next →' : 'Finish'}
+      </button>`;
+  }
+
+  // ── Context Clues ──
+  function renderContextClues(w) {
+    if (!w.example || !w.example.trim()) { session.idx++; renderSessionCard(); return; }
+    const bank = loadBank(session.source);
+    const distractors = getDistractors(w, bank);
+    const choices = shuffle([
+      { text: w.definition, correct: true },
+      ...distractors.map(d => ({ text: d.definition, correct: false })),
+    ]);
+    const area = document.getElementById('session-area');
+    area.innerHTML = `
+      ${progressBar()}
+      ${sessionMeta()}
+      <div class="card" style="background:var(--navy2);color:var(--cream);font-style:italic;font-size:0.95rem;line-height:1.6;margin-bottom:8px;padding:16px;">
+        "${esc(w.example)}"
+      </div>
+      <div style="text-align:center;font-family:var(--font-serif);font-size:1.2rem;color:var(--navy);margin-bottom:16px;">${esc(w.word)}</div>
+      <div class="label" style="margin-bottom:8px;">What does it mean?</div>
+      <div class="mc-choices" id="mc-choices">
+        ${choices.map(c =>
+          `<button class="mc-choice" data-correct="${c.correct}" onclick="APP.answerMC(this,'${w.id}')">${esc(c.text)}</button>`
+        ).join('')}
+      </div>
+      <div id="mc-feedback" class="mc-feedback"></div>`;
+  }
+
+  // ── Synonym Match ──
+  function renderSynonymMatch(w) {
+    const allSyns = [...(w.synonyms||[])];
+    const bank = loadBank(session.source);
+    const nonSyns = shuffle(bank.filter(b =>
+      b.id !== w.id && b.synonyms &&
+      !allSyns.some(s => b.synonyms.includes(s)) &&
+      !allSyns.includes(b.word.toLowerCase())
+    )).slice(0, 3).map(b => (b.synonyms[0]||b.word));
+
+    const correct = allSyns[0] || w.word;
+    const choices = shuffle([correct, ...nonSyns.slice(0,3)]);
+
+    const area = document.getElementById('session-area');
+    area.innerHTML = `
+      ${progressBar()}
+      ${sessionMeta()}
+      <div class="mc-word">${esc(w.word)}</div>
+      <div class="mc-pos">${w.pos||''}</div>
+      <div class="label" style="margin-bottom:8px;text-align:center;">Pick the synonym</div>
+      <div class="mc-choices" id="mc-choices">
+        ${choices.map(c =>
+          `<button class="mc-choice" data-correct="${c===correct}" onclick="APP.answerSyn(this,'${w.id}')">${esc(c)}</button>`
+        ).join('')}
+      </div>
+      <div id="mc-feedback" class="mc-feedback"></div>`;
+  }
+
+  function answerSyn(el, wordId) {
+    if (_mcAnswered) return;
+    _mcAnswered = true;
+    const isCorrect = el.dataset.correct === 'true';
+    el.classList.add(isCorrect ? 'correct' : 'wrong');
+    if (!isCorrect) document.querySelectorAll('.mc-choice[data-correct="true"]').forEach(b => b.classList.add('revealed'));
+    recordResult(wordId, isCorrect ? 'correct' : 'incorrect');
+    if (isCorrect) session.correct++;
+    session.results.push(isCorrect ? 'correct' : 'incorrect');
+    const w = session.words[session.idx];
+    document.getElementById('mc-feedback').innerHTML = `
+      <div style="margin-top:10px;font-size:0.88rem;color:var(--muted);">${esc(w.definition)}</div>
+      <button class="btn btn-primary" style="margin-top:12px;width:100%;" onclick="APP.nextCard()">
+        ${session.idx + 1 < session.words.length ? 'Next →' : 'Finish'}
+      </button>`;
+  }
+
+  function nextCard() {
+    session.idx++;
+    _mcAnswered = false;
+    renderSessionCard();
+  }
+
+  // ── Session end ──
+  function endSession() {
+    if (session.ended) return;
+    session.ended = true;
+    const now = new Date().toISOString();
+    const dur = Math.round((new Date(now) - new Date(session.started_at)) / 1000);
+    const total = session.idx;
+    const correct = session.correct;
+
+    // Update session record
+    const idx = sessions.findIndex(s => s.id === session.id);
+    if (idx !== -1) {
+      sessions[idx] = { ...sessions[idx], ended_at: now, words_studied: total, correct_count: correct, duration_sec: dur };
+    }
+    saveProgressLS();
+
+    const area = document.getElementById('session-area');
+    area.innerHTML = `
+      <div style="text-align:center;padding:32px 0;">
+        <div style="font-size:3rem;margin-bottom:8px;">🎉</div>
+        <div class="summary-big">${total}</div>
+        <div class="summary-label">words studied</div>
+        <div style="margin:20px auto;display:flex;gap:24px;justify-content:center;">
+          <div style="text-align:center;"><div style="font-size:1.5rem;font-weight:700;color:var(--green);">${correct}</div><div class="label">Correct</div></div>
+          <div style="text-align:center;"><div style="font-size:1.5rem;font-weight:700;color:var(--muted);">${total-correct}</div><div class="label">Missed</div></div>
+          <div style="text-align:center;"><div style="font-size:1.5rem;font-weight:700;color:var(--navy);">${total>0?Math.round(correct/total*100):0}%</div><div class="label">Accuracy</div></div>
+        </div>
+        <button class="btn btn-primary btn-full" onclick="APP.navigate('home')">Back to Home</button>
+        <button class="btn btn-outline btn-full" style="margin-top:8px;" onclick="APP.renderStudySetup()">Study Again</button>
+      </div>`;
+  }
+
+  function renderStudySetup2() {
+    document.getElementById('study-setup').classList.remove('hidden');
+    document.getElementById('session-area').classList.add('hidden');
+  }
+
+  // ── WORD LIST ──
+  function renderWordList() {
+    // Lesson selector chips for words view
+    const sources = allSources();
+    const lsel = document.getElementById('word-list-lesson-select');
+    if (!wordListLesson) wordListLesson = sources[0] || null;
+    lsel.innerHTML = `<div class="filter-row">` +
+      sources.map(s =>
+        `<button class="chip ${wordListLesson===s?'active':''}" onclick="APP.setWordLesson('${s}')">${s}</button>`
+      ).join('') + `</div>`;
+
+    renderWordListItems();
+  }
+
+  function setWordLesson(s) {
+    wordListLesson = s;
+    document.querySelectorAll('#word-list-lesson-select .chip').forEach(c => c.classList.toggle('active', c.textContent===s));
+    renderWordListItems();
+  }
+
+  function setWordFilter(el) {
+    wordListFilter = el.dataset.wf;
+    document.querySelectorAll('#view-words .filter-row:nth-child(2) .chip').forEach(c => c.classList.remove('active'));
+    el.classList.add('active');
+    renderWordListItems();
+  }
+
+  function filterWords(q) {
+    wordListSearch = q.trim().toLowerCase();
+    renderWordListItems();
+  }
+
+  function renderWordListItems() {
+    if (!wordListLesson) return;
+    let words = loadBank(wordListLesson);
+    // Status filter
+    if (wordListFilter !== 'all') words = words.filter(w => ((progress[w.id]||{}).status||'new') === wordListFilter);
+    // Search
+    if (wordListSearch) words = words.filter(w =>
+      w.word.toLowerCase().includes(wordListSearch) ||
+      w.definition.toLowerCase().includes(wordListSearch)
+    );
+    words = [...words].sort((a,b) => a.word.localeCompare(b.word));
+
+    document.getElementById('word-count').textContent = `${words.length} word${words.length!==1?'s':''}`;
+    const list = document.getElementById('word-list');
+    if (words.length === 0) {
+      list.innerHTML = '<div class="empty-state"><div class="empty-icon">🔍</div><div>No words found</div></div>';
+      return;
+    }
+    list.innerHTML = words.map(w => {
+      const p = progress[w.id] || {};
+      const status = p.status || 'new';
+      return `<div class="word-list-item" onclick="APP.showWordDetail('${w.id}')">
+        <div>
+          <div class="wli-word">${esc(w.word)} <span class="wli-pos">${w.pos||''}</span></div>
+          <div class="wli-def">${esc(truncate(w.definition,55))}</div>
+        </div>
+        <span class="badge badge-${status}">${status}</span>
+      </div>`;
+    }).join('');
+  }
+
+  // ── WORD DETAIL ──
+  function showWordDetail(wordId, opts = {}) {
+    if (opts.returnTo || currentView !== 'word-detail') {
+      navigate('word-detail', { returnTo: opts.returnTo || currentView, returnWordId: opts.returnWordId });
+    }
+    const w = findWordById(wordId);
+    if (!w) { toast('Word not found'); return; }
+    renderWordDetail(w);
+  }
+
+  function findWordById(id) {
+    for (const s of allSources()) {
+      const found = loadBank(s).find(w => w.id === id);
+      if (found) return found;
+    }
+    return null;
+  }
+
+  function renderWordDetail(w) {
+    const p = getProgress(w.id);
+    const notes = p.notes || '';
+
+    let etymHtml = '';
+    if (w.morpheme_breakdown && w.morpheme_breakdown.parts && w.morpheme_breakdown.parts.length > 0) {
+      const parts = w.morpheme_breakdown.parts.map(pt =>
+        `<div class="wd-etym-part">
+          <div class="wd-etym-affix">${esc(pt.affix)}</div>
+          <div class="wd-etym-type">${pt.type}</div>
+          <div class="wd-etym-meaning">${esc(pt.meaning)}</div>
+        </div>`
+      ).join('<div style="color:#4a6080;align-self:center;font-size:1.2rem;">+</div>');
+      const bridge = w.morpheme_breakdown.etymology_note || w.morpheme_breakdown.bridge || '';
+      etymHtml = `<div class="wd-etym-panel">
+        <div class="label" style="color:#7a91a8;margin-bottom:10px;">Etymology</div>
+        <div class="wd-etym-parts">${parts}</div>
+        ${bridge ? `<div class="wd-etym-bridge">"${esc(bridge)}"</div>` : ''}
+      </div>`;
+    }
+
+    const synonymsHtml = w.synonyms && w.synonyms.length > 0
+      ? `<div class="label" style="margin-bottom:6px;">Synonyms</div>
+        <div class="wd-synonyms">${w.synonyms.map(s =>
+          `<span class="synonym-chip" onclick="APP.searchSynonym('${esc(s)}')">${esc(s)}</span>`
+        ).join('')}</div>`
+      : '';
+
+    const tagsHtml = w.tags && w.tags.length > 0
+      ? `<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:16px;">${w.tags.map(t =>
+          `<span class="badge" style="background:var(--cream2);color:var(--muted);">${TAG_LABELS[t]||t}</span>`
+        ).join('')}</div>`
+      : '';
+
+    document.getElementById('word-detail-content').innerHTML = `
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:4px;">
+        <div class="wd-word">${esc(w.word)}</div>
+        <span class="badge badge-${p.status||'new'}" style="margin-top:8px;">${p.status||'new'}</span>
+      </div>
+      <div class="wd-pos">${w.pos || ''}</div>
+      <div class="wd-def">${esc(w.definition)}</div>
+      ${w.example ? `<div class="wd-example">"${esc(w.example)}"</div>` : ''}
+      ${etymHtml}
+      ${synonymsHtml}
+      ${tagsHtml}
+      ${w.sat_trap ? `<div class="wd-sat-trap">⚠️ <strong>SAT Trap:</strong> ${esc(w.sat_trap)}</div>` : ''}
+      <div class="label" style="margin-bottom:6px;">Personal Notes</div>
+      <textarea class="input wd-notes" id="wd-notes-ta" placeholder="Write your own mnemonic…" rows="3">${esc(notes)}</textarea>
+      <button class="btn btn-primary btn-full" style="margin-top:8px;" onclick="APP.saveNotes('${w.id}')">Save Note</button>
+      <div style="margin-top:16px;display:flex;gap:8px;">
+        <button class="btn btn-outline btn-sm" style="flex:1;" onclick="APP.studyThisWord('${w.id}')">Study this word</button>
+        <button class="btn btn-sm" style="flex:1;background:var(--cream2);" onclick="APP.skipWord('${w.id}')">Mark skipped</button>
+      </div>
+      <div class="label" style="margin-top:16px;margin-bottom:4px;">Source: ${w.source} · ${w.source_id||'—'}</div>
+    `;
+  }
+
+  function saveNotes(wordId) {
+    const ta = document.getElementById('wd-notes-ta');
+    if (!ta) return;
+    const p = getProgress(wordId);
+    p.notes = ta.value.trim();
+    progress[wordId] = p;
+    saveProgressLS();
+    toast('Note saved');
+  }
+
+  function searchSynonym(word) {
+    wordListSearch = word.toLowerCase();
+    const input = document.getElementById('word-search');
+    if (input) input.value = word;
+    navigate('words');
+    renderWordListItems();
+  }
+
+  function studyThisWord(wordId) {
+    const w = findWordById(wordId);
+    if (!w) return;
+    navigate('study', { returnTo: 'word-detail', returnWordId: wordId });
+    session = {
+      words: [w], idx: 0, mode: 'flashcard', results: [],
+      started_at: new Date().toISOString(), correct: 0,
+      source: w.source, id: uuid4(), ended: false,
+    };
+    sessions.push({ id: session.id, mode: 'flashcard', started_at: session.started_at, ended_at: null, words_studied: 0, correct_count: 0, duration_sec: 0 });
+    saveProgressLS();
+    document.getElementById('study-setup').classList.add('hidden');
+    document.getElementById('session-area').classList.remove('hidden');
+    renderSessionCard();
+  }
+
+  function skipWord(wordId) {
+    toast('Skipped');
+    goBack();
+  }
+
+  // ── ETYMOLOGY ──
+  function renderEtymology() {
+    document.getElementById('etym-browser').classList.remove('hidden');
+    document.getElementById('etym-detail').classList.add('hidden');
+    document.getElementById('etym-drill-area').classList.add('hidden');
+    renderMorphGrid();
+  }
+
+  function renderMorphGrid() {
+    const m = loadMorphemes();
+    let filtered = m;
+    if (etymTypeFilter !== 'all') filtered = filtered.filter(x => x.type === etymTypeFilter);
+    if (etymSearch) filtered = filtered.filter(x =>
+      x.affix.toLowerCase().includes(etymSearch) ||
+      x.meaning.toLowerCase().includes(etymSearch)
+    );
+    document.getElementById('etym-count').textContent = `${filtered.length} morpheme${filtered.length!==1?'s':''}`;
+    document.getElementById('morph-grid').innerHTML = filtered.map(m =>
+      `<div class="morph-card" onclick="APP.showMorphDetail(${JSON.stringify(JSON.stringify(m))})">
+        <div class="morph-type">${m.type}</div>
+        <div class="morph-affix">${esc(m.affix)}</div>
+        <div class="morph-meaning">${esc(m.meaning)}</div>
+        ${m.groups && m.groups[0] ? `<div class="morph-tag">${TAG_LABELS[m.groups[0]]||m.groups[0]}</div>` : ''}
+      </div>`
+    ).join('') || '<div class="empty-state"><div class="empty-icon">🔍</div><div>No morphemes found</div></div>';
+  }
+
+  function setEtymType(el) {
+    etymTypeFilter = el.dataset.et;
+    document.querySelectorAll('#etym-type-filter .chip').forEach(c => c.classList.remove('active'));
+    el.classList.add('active');
+    renderMorphGrid();
+  }
+
+  function filterMorphemes(q) {
+    etymSearch = q.trim().toLowerCase();
+    renderMorphGrid();
+  }
+
+  function showEtymBrowser() {
+    renderEtymology();
+  }
+
+  function showMorphDetail(mJson) {
+    const m = JSON.parse(mJson);
+    document.getElementById('etym-browser').classList.add('hidden');
+    document.getElementById('etym-detail').classList.remove('hidden');
+    document.getElementById('etym-drill-area').classList.add('hidden');
+
+    const examples = m.examples && m.examples.length
+      ? `<div class="label" style="margin-bottom:8px;">Example Words</div>
+        <div class="morph-examples">${m.examples.map(e =>
+          `<span class="morph-example" onclick="APP.searchSynonym('${esc(e)}')">${esc(e)}</span>`
+        ).join('')}</div>`
+      : '';
+
+    const groups = m.groups && m.groups.length
+      ? m.groups.map(g => `<span class="badge" style="background:var(--cream2);color:var(--muted);">${TAG_LABELS[g]||g}</span>`).join(' ')
+      : '';
+
+    document.getElementById('etym-detail-content').innerHTML = `
+      <div class="morph-detail-type">${m.type}</div>
+      <div class="morph-detail-affix">${esc(m.affix)}</div>
+      <div class="morph-detail-meaning">${esc(m.meaning)}</div>
+      ${groups ? `<div style="margin-bottom:16px;">${groups}</div>` : ''}
+      ${examples}
+    `;
+  }
+
+  function startEtymDrill() {
+    const m = loadMorphemes();
+    if (m.length < 4) { toast('Not enough morphemes for drill'); return; }
+    _etymDrillList = shuffle([...m]).slice(0, 20);
+    _etimDrillIdx = 0;
+    _etmDrillAnswered = false;
+    document.getElementById('etym-browser').classList.add('hidden');
+    document.getElementById('etym-detail').classList.add('hidden');
+    document.getElementById('etym-drill-area').classList.remove('hidden');
+    renderEtymDrillCard();
+  }
+
+  function renderEtymDrillCard() {
+    if (_etimDrillIdx >= _etymDrillList.length) {
+      document.getElementById('etym-drill-content').innerHTML = `
+        <div style="text-align:center;padding:40px 0;">
+          <div style="font-size:2.5rem;margin-bottom:12px;">✅</div>
+          <div class="summary-big">${_etymDrillList.length}</div>
+          <div class="summary-label">morphemes drilled</div>
+          <button class="btn btn-primary btn-full" style="margin-top:24px;" onclick="APP.showEtymBrowser()">Done</button>
+        </div>`;
+      return;
+    }
+    _etmDrillAnswered = false;
+    const m = loadMorphemes();
+    const target = _etymDrillList[_etimDrillIdx];
+    const others = shuffle(m.filter(x => x.affix !== target.affix)).slice(0, 3);
+    const choices = shuffle([target.meaning, ...others.map(o => o.meaning)]);
+
+    document.getElementById('etym-drill-content').innerHTML = `
+      <div class="fc-progress-bar"><div class="fc-progress-bar-fill" style="width:${(_etimDrillIdx/_etymDrillList.length)*100}%"></div></div>
+      <div class="fc-meta"><span>${_etimDrillIdx+1}/${_etymDrillList.length}</span></div>
+      <div class="etym-drill-card">
+        <div class="drill-prompt">What does this mean?</div>
+        <div class="drill-target">${esc(target.affix)}</div>
+        <div style="font-size:0.7rem;color:#4a6080;margin-top:8px;">${target.type}</div>
+      </div>
+      <div class="drill-choices">
+        ${choices.map(c =>
+          `<button class="drill-choice" data-correct="${c===target.meaning}" onclick="APP.answerDrill(this)">${esc(c)}</button>`
+        ).join('')}
+      </div>
+      <div id="drill-feedback" style="margin-top:12px;"></div>`;
+  }
+
+  function answerDrill(el) {
+    if (_etmDrillAnswered) return;
+    _etmDrillAnswered = true;
+    const isCorrect = el.dataset.correct === 'true';
+    el.classList.add(isCorrect ? 'correct' : 'wrong');
+    if (!isCorrect) document.querySelectorAll('.drill-choice[data-correct="true"]').forEach(b => b.classList.add('correct'));
+    document.getElementById('drill-feedback').innerHTML = `
+      <button class="btn btn-primary btn-full" onclick="APP.nextDrillCard()">
+        ${_etimDrillIdx + 1 < _etymDrillList.length ? 'Next →' : 'Finish'}
+      </button>`;
+  }
+
+  function nextDrillCard() {
+    _etimDrillIdx++;
+    renderEtymDrillCard();
+  }
+
+  // ── STATS ──
+  function renderStats() {
+    const words = allWords();
+    const total = words.length;
+
+    // Session count & accuracy
+    document.getElementById('stats-sessions').textContent = sessions.length;
+    const totalAttempts = sessions.reduce((s,x) => s + (x.words_studied||0), 0);
+    const totalCorrect  = sessions.reduce((s,x) => s + (x.correct_count||0), 0);
+    document.getElementById('stats-accuracy').textContent = totalAttempts > 0
+      ? Math.round(totalCorrect/totalAttempts*100)+'%' : '—';
+
+    // Update settings fields
+    document.getElementById('daily-goal-input').value = profile.daily_goal || 10;
+    document.getElementById('name-input').value = profile.name || '';
+
+    // Mastery bars
+    const counts = { new:0, learning:0, reviewing:0, mastered:0 };
+    words.forEach(w => { const s = (progress[w.id]||{}).status||'new'; counts[s]++; });
+    const barColors = { mastered:'#16a34a', reviewing:'#3b82f6', learning:'#f59e0b', new:'#9ca3af' };
+    document.getElementById('mastery-bars').innerHTML = Object.entries(counts).map(([s,n]) =>
+      `<div class="bar-row">
+        <div class="bar-label">${s.charAt(0).toUpperCase()+s.slice(1)}</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${total?n/total*100:0}%;background:${barColors[s]};"></div></div>
+        <div class="bar-val">${n}</div>
+      </div>`
+    ).join('');
+
+    // Weakest words
+    const weak = words
+      .map(w => ({ w, score: (progress[w.id]||{}).mastery_score||0, attempts: (progress[w.id]||{}).attempt_count||0 }))
+      .filter(x => x.attempts > 0)
+      .sort((a,b) => a.score - b.score)
+      .slice(0, 20);
+    document.getElementById('weakest-words').innerHTML = weak.length === 0
+      ? '<div style="color:var(--muted);font-size:0.82rem;">Study some words first</div>'
+      : weak.map(({w,score}) =>
+          `<div class="bar-row" style="cursor:pointer;" onclick="APP.showWordDetail('${w.id}')">
+            <div class="bar-label" title="${w.word}">${esc(w.word)}</div>
+            <div class="bar-track"><div class="bar-fill" style="width:${score}%;"></div></div>
+            <div class="bar-val">${score}</div>
+          </div>`
+        ).join('');
+
+    // Tag breakdown
+    const tagScores = {};
+    const tagCounts = {};
+    words.forEach(w => {
+      const score = (progress[w.id]||{}).mastery_score;
+      if (score === undefined || score === null) return;
+      (w.tags||[]).forEach(t => {
+        tagScores[t] = (tagScores[t]||0) + score;
+        tagCounts[t] = (tagCounts[t]||0) + 1;
+      });
+    });
+    const tagAvg = Object.entries(tagScores)
+      .map(([t,sum]) => ({ t, avg: Math.round(sum/tagCounts[t]) }))
+      .sort((a,b) => a.avg - b.avg);
+    document.getElementById('tag-breakdown').innerHTML = tagAvg.length === 0
+      ? '<div style="color:var(--muted);font-size:0.82rem;">Study more words to see group scores</div>'
+      : tagAvg.map(({t,avg}) =>
+          `<div class="bar-row">
+            <div class="bar-label">${TAG_LABELS[t]||t}</div>
+            <div class="bar-track"><div class="bar-fill" style="width:${avg}%;"></div></div>
+            <div class="bar-val">${avg}</div>
+          </div>`
+        ).join('');
+  }
+
+  function setDailyGoal(val) {
+    const n = Math.min(50, Math.max(5, parseInt(val)||10));
+    profile.daily_goal = n;
+    lsSet(LS.PROFILE, profile);
+  }
+
+  function setName(val) {
+    const name = val.trim();
+    if (!name) return;
+    profile.name = name;
+    lsSet(LS.PROFILE, profile);
+  }
+
+  // ── SAVE / LOAD ──
+  function buildProgressFile() {
+    return JSON.stringify({
+      version: 1,
+      profile,
+      progress,
+      sessions: sessions.slice(-90),
+    }, null, 2);
+  }
+
+  async function saveProgress() {
+    const content = buildProgressFile();
+    const blob = new Blob([content], { type: 'application/json' });
+
+    // Try File System Access API (Chrome desktop)
+    if (window.showSaveFilePicker && !_fsHandle) {
+      try {
+        _fsHandle = await window.showSaveFilePicker({
+          suggestedName: 'SAT_CODEX_progress.json',
+          types: [{ description: 'JSON', accept: { 'application/json': ['.json'] } }],
+        });
+      } catch { _fsHandle = null; }
+    }
+    if (_fsHandle) {
+      try {
+        const writable = await _fsHandle.createWritable();
+        await writable.write(blob);
+        await writable.close();
+        toast('Progress saved ✓');
+        return;
+      } catch { _fsHandle = null; }
+    }
+
+    // Fallback: download
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = 'SAT_CODEX_progress.json';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    toast('Progress file downloaded');
+  }
+
+  function importProgress(input) {
+    const file = input.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = e => {
+      try {
+        const data = JSON.parse(e.target.result);
+        mergeProgress(data);
+        toast('Progress loaded ✓');
+        renderHome();
+        dismissBanner();
+      } catch { toast('Error reading file'); }
+    };
+    reader.readAsText(file);
+    input.value = '';
+  }
+
+  function mergeProgress(data) {
+    // Profile: file wins
+    if (data.profile) {
+      profile = { ...profile, ...data.profile };
+      lsSet(LS.PROFILE, profile);
+    }
+    // Progress: keep higher attempt_count
+    if (data.progress) {
+      Object.entries(data.progress).forEach(([id, p]) => {
+        const existing = progress[id];
+        if (!existing || (p.attempt_count||0) > (existing.attempt_count||0)) {
+          progress[id] = p;
+        }
+      });
+    }
+    // Sessions: merge by id, deduplicate
+    if (data.sessions && Array.isArray(data.sessions)) {
+      const existing = new Set(sessions.map(s => s.id));
+      data.sessions.forEach(s => { if (!existing.has(s.id)) sessions.push(s); });
+    }
+    saveProgressLS();
+  }
+
+  // ── Keyboard shortcuts ──
+  function handleKeyDown(e) {
+    if (currentView === 'study' && !document.getElementById('study-setup').classList.contains('hidden')) return;
+    if (currentView === 'study' && session.mode === 'flashcard') {
+      if (e.code === 'Space' && !_fcFlipped) { e.preventDefault(); flipCard(); return; }
+      if (_fcFlipped) {
+        if (e.code === 'Digit1' || e.code === 'ArrowLeft')  rateCard('again');
+        if (e.code === 'Digit2')  rateCard('hard');
+        if (e.code === 'Digit3' || e.code === 'ArrowRight') rateCard('correct');
+        if (e.code === 'Digit4') rateCard('easy');
+      }
+    }
+  }
+
+  // ── Utilities ──
+  function shuffle(arr) {
+    const a = [...arr];
+    for (let i = a.length-1; i > 0; i--) {
+      const j = Math.floor(Math.random()*(i+1));
+      [a[i],a[j]] = [a[j],a[i]];
+    }
+    return a;
+  }
+
+  function truncate(s, n) {
+    if (!s) return '';
+    return s.length > n ? s.slice(0, n) + '…' : s;
+  }
+
+  function esc(s) {
+    if (!s) return '';
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  function toast(msg, dur=2500) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.remove('hidden');
+    clearTimeout(el._tid);
+    el._tid = setTimeout(() => el.classList.add('hidden'), dur);
+  }
+
+  // ── Init ──
+  function init() {
+    document.addEventListener('keydown', handleKeyDown);
+    // Enter on first-launch name input
+    document.getElementById('fl-name-input').addEventListener('keydown', e => {
+      if (e.key === 'Enter') firstLaunchSubmit();
+    });
+    checkFirstLaunch();
+  }
+
+  // ── Public API ──
+  return {
+    navigate, goBack,
+    firstLaunchSubmit,
+    dismissBanner,
+    renderStudySetup: renderStudySetup2,
+    selectLesson, selectMode, selectFilter, selectLen,
+    startSession,
+    flipCard, rateCard, answerMC, answerFB, answerSyn, nextCard, endSession,
+    setWordLesson, setWordFilter, filterWords,
+    showWordDetail, saveNotes, searchSynonym, studyThisWord, skipWord,
+    renderEtymology, showEtymBrowser, showMorphDetail,
+    setEtymType, filterMorphemes, startEtymDrill, answerDrill, nextDrillCard,
+    renderStats, setDailyGoal, setName,
+    saveProgress, importProgress,
+    init,
+    toast, // exposed for testing
+  };
+})();
+
+document.addEventListener('DOMContentLoaded', () => APP.init());
+</script>
+</body>
+</html>

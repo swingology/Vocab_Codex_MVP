@@ -1,0 +1,3244 @@
+[
+  {
+    "affix": "a-, an-",
+    "meaning": "not, without",
+    "type": "prefix",
+    "groups": [
+      "negation"
+    ],
+    "examples": [
+      "amoral",
+      "atypical",
+      "anarchy",
+      "anomaly",
+      "apathy",
+      "anemia",
+      "atheist",
+      "asymmetry"
+    ]
+  },
+  {
+    "affix": "anti-",
+    "meaning": "against, opposing",
+    "type": "prefix",
+    "groups": [
+      "negation"
+    ],
+    "examples": [
+      "antithesis",
+      "antipathy",
+      "antagonist",
+      "antisocial",
+      "antidote",
+      "anticlimactic"
+    ]
+  },
+  {
+    "affix": "contra-",
+    "meaning": "against, opposite",
+    "type": "prefix",
+    "groups": [
+      "negation"
+    ],
+    "examples": [
+      "contradict",
+      "contrary",
+      "contrast",
+      "contravene",
+      "controversy",
+      "contrite"
+    ]
+  },
+  {
+    "affix": "dis-",
+    "meaning": "not, reverse, apart",
+    "type": "prefix",
+    "groups": [
+      "negation",
+      "together-apart"
+    ],
+    "examples": [
+      "disavow",
+      "disparate",
+      "dissonance",
+      "discredit",
+      "dispassionate",
+      "dissemble",
+      "disparage"
+    ]
+  },
+  {
+    "affix": "il-, im-, in-, ir-",
+    "meaning": "not",
+    "type": "prefix",
+    "groups": [
+      "negation"
+    ],
+    "examples": [
+      "illicit",
+      "impetuous",
+      "incongruous",
+      "irresolute",
+      "insolent",
+      "impudent",
+      "indelible",
+      "implicit"
+    ]
+  },
+  {
+    "affix": "un-",
+    "meaning": "not, reverse",
+    "type": "prefix",
+    "groups": [
+      "negation"
+    ],
+    "examples": [
+      "untenable",
+      "unequivocal",
+      "unprecedented",
+      "uncanny",
+      "unscrupulous",
+      "ubiquitous"
+    ]
+  },
+  {
+    "affix": "ob-",
+    "meaning": "against, in the way",
+    "type": "prefix",
+    "groups": [
+      "negation"
+    ],
+    "examples": [
+      "obstinate",
+      "obstruct",
+      "oblivious",
+      "obscure",
+      "obtuse",
+      "oblique",
+      "obliterate"
+    ]
+  },
+  {
+    "affix": "ab-",
+    "meaning": "away from",
+    "type": "prefix",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "aberrant",
+      "abnormal",
+      "abscond",
+      "abstain",
+      "abjure",
+      "abhor",
+      "abstinence"
+    ]
+  },
+  {
+    "affix": "ad-",
+    "meaning": "toward, to",
+    "type": "prefix",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "adhere",
+      "advocate",
+      "admonish",
+      "adjacent",
+      "adroit",
+      "adversary",
+      "adept"
+    ]
+  },
+  {
+    "affix": "circum-",
+    "meaning": "around",
+    "type": "prefix",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "circumspect",
+      "circumvent",
+      "circumscribe",
+      "circumlocution",
+      "circumstance"
+    ]
+  },
+  {
+    "affix": "e-, ex-",
+    "meaning": "out, out of, away",
+    "type": "prefix",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "exodus",
+      "elicit",
+      "exacerbate",
+      "exculpate",
+      "exonerate",
+      "extraneous",
+      "exorbitant",
+      "exemplary"
+    ]
+  },
+  {
+    "affix": "inter-",
+    "meaning": "between, among",
+    "type": "prefix",
+    "groups": [
+      "movement",
+      "together-apart"
+    ],
+    "examples": [
+      "intermittent",
+      "intersperse",
+      "intervene",
+      "intercede",
+      "interminable",
+      "interpolate"
+    ]
+  },
+  {
+    "affix": "per-",
+    "meaning": "through, thoroughly",
+    "type": "prefix",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "permeate",
+      "pervade",
+      "pervasive",
+      "perspicacious",
+      "pertinacious",
+      "persevere"
+    ]
+  },
+  {
+    "affix": "trans-",
+    "meaning": "across, beyond",
+    "type": "prefix",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "transient",
+      "transgress",
+      "transcend",
+      "transmute",
+      "translucent",
+      "transpose"
+    ]
+  },
+  {
+    "affix": "bene-",
+    "meaning": "good, well",
+    "type": "prefix",
+    "groups": [
+      "good-bad"
+    ],
+    "examples": [
+      "benevolent",
+      "beneficent",
+      "benign",
+      "beneficial",
+      "benefactor",
+      "benevolence"
+    ]
+  },
+  {
+    "affix": "eu-",
+    "meaning": "good, well",
+    "type": "prefix",
+    "groups": [
+      "good-bad"
+    ],
+    "examples": [
+      "euphemism",
+      "euphoria",
+      "eulogy",
+      "eulogize",
+      "euthanasia"
+    ]
+  },
+  {
+    "affix": "mal-",
+    "meaning": "bad, wrong",
+    "type": "prefix",
+    "groups": [
+      "good-bad"
+    ],
+    "examples": [
+      "malevolent",
+      "malicious",
+      "malign",
+      "malignant",
+      "malodorous",
+      "malefactor",
+      "maladroit"
+    ]
+  },
+  {
+    "affix": "mis-",
+    "meaning": "wrong, bad",
+    "type": "prefix",
+    "groups": [
+      "good-bad"
+    ],
+    "examples": [
+      "miscreant",
+      "misnomer",
+      "misanthrope",
+      "mitigate"
+    ]
+  },
+  {
+    "affix": "pseudo-",
+    "meaning": "false, fake",
+    "type": "prefix",
+    "groups": [
+      "good-bad",
+      "knowledge"
+    ],
+    "examples": [
+      "pseudonym",
+      "pseudoscience",
+      "pseudointellectual"
+    ]
+  },
+  {
+    "affix": "phil-",
+    "meaning": "love of",
+    "type": "prefix",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "philanthropist",
+      "philharmonic",
+      "philosophy",
+      "philanthropy",
+      "philology"
+    ]
+  },
+  {
+    "affix": "ante-",
+    "meaning": "before",
+    "type": "prefix",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "antecedent",
+      "antedate",
+      "anterior",
+      "antediluvian"
+    ]
+  },
+  {
+    "affix": "post-",
+    "meaning": "after",
+    "type": "prefix",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "posterity",
+      "posthumous",
+      "postmortem",
+      "postpone"
+    ]
+  },
+  {
+    "affix": "pre-",
+    "meaning": "before",
+    "type": "prefix",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "precursor",
+      "precocious",
+      "premise",
+      "prescient",
+      "preeminent",
+      "preponderance"
+    ]
+  },
+  {
+    "affix": "retro-",
+    "meaning": "backward, back",
+    "type": "prefix",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "retrospect",
+      "retrograde",
+      "retrospective",
+      "retrogress"
+    ]
+  },
+  {
+    "affix": "neo-",
+    "meaning": "new",
+    "type": "prefix",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "neologism",
+      "neoclassical",
+      "neophyte",
+      "neolithic"
+    ]
+  },
+  {
+    "affix": "re-",
+    "meaning": "again, back",
+    "type": "prefix",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "recant",
+      "relegate",
+      "reticent",
+      "rectify",
+      "refute",
+      "reclusive",
+      "repudiate"
+    ]
+  },
+  {
+    "affix": "ambi-",
+    "meaning": "both, around",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "ambiguous",
+      "ambivalent",
+      "ambidextrous",
+      "ambient"
+    ]
+  },
+  {
+    "affix": "hyper-",
+    "meaning": "over, excessive",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "hyperbole",
+      "hyperactive",
+      "hypercritical"
+    ]
+  },
+  {
+    "affix": "hypo-",
+    "meaning": "under, below",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "hypocrite",
+      "hypothesis",
+      "hypothetical",
+      "hypocrisy"
+    ]
+  },
+  {
+    "affix": "macro-",
+    "meaning": "large",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "macrocosm",
+      "macroeconomic"
+    ]
+  },
+  {
+    "affix": "micro-",
+    "meaning": "small",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "microcosm",
+      "microscopic",
+      "minute"
+    ]
+  },
+  {
+    "affix": "omni-",
+    "meaning": "all, every",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "omnipotent",
+      "omniscient",
+      "omnivore",
+      "omnipresent"
+    ]
+  },
+  {
+    "affix": "super-, sur-",
+    "meaning": "above, beyond",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "superfluous",
+      "supersede",
+      "surfeit",
+      "supercilious",
+      "surpass",
+      "surmount"
+    ]
+  },
+  {
+    "affix": "sub-",
+    "meaning": "under, below",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "subjugate",
+      "submissive",
+      "subordinate",
+      "subversive",
+      "subtle",
+      "succinct"
+    ]
+  },
+  {
+    "affix": "co-, com-, con-",
+    "meaning": "together, with",
+    "type": "prefix",
+    "groups": [
+      "together-apart"
+    ],
+    "examples": [
+      "coerce",
+      "concede",
+      "conspicuous",
+      "convoluted",
+      "conciliate",
+      "complacent",
+      "condone"
+    ]
+  },
+  {
+    "affix": "se-",
+    "meaning": "apart, aside",
+    "type": "prefix",
+    "groups": [
+      "together-apart"
+    ],
+    "examples": [
+      "seclude",
+      "segregate",
+      "sequester",
+      "secede",
+      "sedulous"
+    ]
+  },
+  {
+    "affix": "syn-, sym-",
+    "meaning": "together, with",
+    "type": "prefix",
+    "groups": [
+      "together-apart"
+    ],
+    "examples": [
+      "synthesis",
+      "sympathy",
+      "synchronize",
+      "symmetry",
+      "synopsis",
+      "synergy"
+    ]
+  },
+  {
+    "affix": "intra-",
+    "meaning": "within",
+    "type": "prefix",
+    "groups": [
+      "together-apart"
+    ],
+    "examples": [
+      "intransigent",
+      "introspective",
+      "intrinsic"
+    ]
+  },
+  {
+    "affix": "vice-",
+    "meaning": "in place of",
+    "type": "prefix",
+    "groups": [
+      "law-power"
+    ],
+    "examples": [
+      "vicarious",
+      "vicissitude"
+    ]
+  },
+  {
+    "affix": "-able, -ible",
+    "meaning": "capable of, worthy of",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "formidable",
+      "indelible",
+      "tractable",
+      "intractable",
+      "culpable",
+      "fallible",
+      "amenable"
+    ]
+  },
+  {
+    "affix": "-acious, -icious",
+    "meaning": "inclined to, full of",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "tenacious",
+      "loquacious",
+      "voracious",
+      "audacious",
+      "perspicacious",
+      "sagacious",
+      "mendacious"
+    ]
+  },
+  {
+    "affix": "-al, -ial",
+    "meaning": "relating to",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "ephemeral",
+      "banal",
+      "peripheral",
+      "cardinal",
+      "pedantic",
+      "venal",
+      "penal"
+    ]
+  },
+  {
+    "affix": "-ance, -ence",
+    "meaning": "state, quality, act",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "temperance",
+      "eloquence",
+      "reticence",
+      "ambivalence",
+      "complacence",
+      "munificence"
+    ]
+  },
+  {
+    "affix": "-ant, -ent",
+    "meaning": "inclined to, one who",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "benevolent",
+      "recalcitrant",
+      "complaisant",
+      "diffident",
+      "belligerent",
+      "sentient"
+    ]
+  },
+  {
+    "affix": "-ary, -ory",
+    "meaning": "relating to, place for",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "cursory",
+      "perfunctory",
+      "mercenary",
+      "visionary",
+      "dilatory",
+      "laudatory"
+    ]
+  },
+  {
+    "affix": "-ic, -ical",
+    "meaning": "relating to, having quality of",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "rhetoric",
+      "stoic",
+      "satiric",
+      "lyric",
+      "didactic",
+      "pedantic",
+      "cryptic"
+    ]
+  },
+  {
+    "affix": "-ive",
+    "meaning": "having tendency to",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "pensive",
+      "pensive",
+      "evasive",
+      "pervasive",
+      "pejorative",
+      "tentative",
+      "vindictive"
+    ]
+  },
+  {
+    "affix": "-ity, -ty",
+    "meaning": "state, quality",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "duplicity",
+      "sagacity",
+      "tenacity",
+      "vivacity",
+      "frugality",
+      "temerity",
+      "alacrity"
+    ]
+  },
+  {
+    "affix": "-ness",
+    "meaning": "state, quality",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "aloofness",
+      "terseness",
+      "starkness",
+      "sullenness"
+    ]
+  },
+  {
+    "affix": "-ose, -ous",
+    "meaning": "full of, having",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "grandiose",
+      "verbose",
+      "morose",
+      "magnanimous",
+      "ominous",
+      "precipitous",
+      "rigorous"
+    ]
+  },
+  {
+    "affix": "-tude",
+    "meaning": "state, quality",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "fortitude",
+      "solicitude",
+      "turpitude",
+      "rectitude",
+      "platitude",
+      "verisimilitude"
+    ]
+  },
+  {
+    "affix": "-ulent, -olent",
+    "meaning": "full of",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "fraudulent",
+      "virulent",
+      "turbulent",
+      "truculent",
+      "redolent",
+      "benevolent",
+      "malevolent"
+    ]
+  },
+  {
+    "affix": "-ate",
+    "meaning": "to make, to perform",
+    "type": "suffix",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "mitigate",
+      "alleviate",
+      "cultivate",
+      "exacerbate",
+      "placate",
+      "exculpate",
+      "vindicate"
+    ]
+  },
+  {
+    "affix": "-ation, -ion",
+    "meaning": "act, process, state",
+    "type": "suffix",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "elation",
+      "tribulation",
+      "vexation",
+      "trepidation",
+      "dissipation",
+      "consternation"
+    ]
+  },
+  {
+    "affix": "-fy, -ify",
+    "meaning": "to make",
+    "type": "suffix",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "nullify",
+      "rectify",
+      "mollify",
+      "edify",
+      "vilify",
+      "petrify",
+      "magnify"
+    ]
+  },
+  {
+    "affix": "-ize, -ise",
+    "meaning": "to make, to practice",
+    "type": "suffix",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "ostracize",
+      "scrutinize",
+      "rationalize",
+      "idolize",
+      "patronize",
+      "stigmatize"
+    ]
+  },
+  {
+    "affix": "-ment",
+    "meaning": "result, act",
+    "type": "suffix",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "predicament",
+      "temperament",
+      "adornment",
+      "bereavement",
+      "estrangement"
+    ]
+  },
+  {
+    "affix": "-ure",
+    "meaning": "act, process, result",
+    "type": "suffix",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "censure",
+      "conjure",
+      "composure",
+      "forfeiture",
+      "rupture",
+      "stricture"
+    ]
+  },
+  {
+    "affix": "-er, -or, -ist",
+    "meaning": "one who",
+    "type": "suffix",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "antagonist",
+      "pragmatist",
+      "altruist",
+      "satirist",
+      "polemicist",
+      "apologist"
+    ]
+  },
+  {
+    "affix": "-logy",
+    "meaning": "study of",
+    "type": "suffix",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "etymology",
+      "ideology",
+      "theology",
+      "anthropology",
+      "methodology"
+    ]
+  },
+  {
+    "affix": "-ism",
+    "meaning": "doctrine, practice",
+    "type": "suffix",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "dogmatism",
+      "cynicism",
+      "stoicism",
+      "nihilism",
+      "narcissism",
+      "pragmatism"
+    ]
+  },
+  {
+    "affix": "-less",
+    "meaning": "without",
+    "type": "suffix",
+    "groups": [
+      "negation"
+    ],
+    "examples": [
+      "feckless",
+      "reckless",
+      "relentless",
+      "ruthless",
+      "hapless",
+      "listless",
+      "guileless"
+    ]
+  },
+  {
+    "affix": "-ward",
+    "meaning": "in direction of",
+    "type": "suffix",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "wayward",
+      "refractory"
+    ]
+  },
+  {
+    "affix": "-escent",
+    "meaning": "becoming",
+    "type": "suffix",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "obsolescent",
+      "adolescent",
+      "convalescent",
+      "iridescent",
+      "luminescent"
+    ]
+  },
+  {
+    "affix": "AGO, ACT",
+    "meaning": "to do, drive",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "prodigal",
+      "agitate",
+      "enact",
+      "exact",
+      "transact",
+      "react",
+      "proactive"
+    ]
+  },
+  {
+    "affix": "ALT",
+    "meaning": "high",
+    "type": "root",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "altruism",
+      "exalt",
+      "altitude",
+      "altar"
+    ]
+  },
+  {
+    "affix": "ANIM",
+    "meaning": "mind, spirit, life",
+    "type": "root",
+    "groups": [
+      "life-body",
+      "feeling"
+    ],
+    "examples": [
+      "magnanimous",
+      "unanimous",
+      "animated",
+      "animosity",
+      "equanimity",
+      "pusillanimous"
+    ]
+  },
+  {
+    "affix": "ART",
+    "meaning": "skill, craft",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "artifice",
+      "artisan",
+      "artful",
+      "artifact",
+      "artificial",
+      "inartful"
+    ]
+  },
+  {
+    "affix": "AUD",
+    "meaning": "to hear",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "audacious",
+      "inaudible",
+      "auditory",
+      "audition",
+      "audience",
+      "audit"
+    ]
+  },
+  {
+    "affix": "AUG, AUX",
+    "meaning": "to increase, grow",
+    "type": "root",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "augment",
+      "august",
+      "auxiliary",
+      "inaugurate"
+    ]
+  },
+  {
+    "affix": "BON, BEN",
+    "meaning": "good",
+    "type": "root",
+    "groups": [
+      "good-bad"
+    ],
+    "examples": [
+      "bonus",
+      "bonhomie",
+      "bounty",
+      "boon",
+      "benign",
+      "benignt"
+    ]
+  },
+  {
+    "affix": "CAD, CAS, CID",
+    "meaning": "to fall",
+    "type": "root",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "decadent",
+      "cascade",
+      "casualty",
+      "coincidence",
+      "incidental",
+      "accident"
+    ]
+  },
+  {
+    "affix": "CAP, CEPT",
+    "meaning": "to take, seize",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "capable",
+      "captivate",
+      "inception",
+      "perceptive",
+      "susceptible",
+      "receptive",
+      "deceptive"
+    ]
+  },
+  {
+    "affix": "CARD, CORD",
+    "meaning": "heart",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "cordial",
+      "discord",
+      "accord",
+      "concordance",
+      "concord",
+      "cardiovascular",
+      "discordant"
+    ]
+  },
+  {
+    "affix": "CED, CESS",
+    "meaning": "to go, yield",
+    "type": "root",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "concede",
+      "precedent",
+      "recede",
+      "secede",
+      "precede",
+      "antecedent",
+      "accede",
+      "excessive"
+    ]
+  },
+  {
+    "affix": "CID, CIS",
+    "meaning": "to cut, kill",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "incisive",
+      "decisive",
+      "concise",
+      "succinct",
+      "precision",
+      "incision"
+    ]
+  },
+  {
+    "affix": "CLAR",
+    "meaning": "clear, bright",
+    "type": "root",
+    "groups": [
+      "light"
+    ],
+    "examples": [
+      "clarity",
+      "clarify",
+      "declare",
+      "clairvoyant",
+      "clarion"
+    ]
+  },
+  {
+    "affix": "CLUD, CLUS",
+    "meaning": "to close, shut",
+    "type": "root",
+    "groups": [
+      "together-apart"
+    ],
+    "examples": [
+      "preclude",
+      "seclude",
+      "reclusive",
+      "conclusive",
+      "occlude",
+      "exclusive",
+      "seclusion"
+    ]
+  },
+  {
+    "affix": "COGN, GNOS",
+    "meaning": "to know",
+    "type": "root",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "cognizant",
+      "incognito",
+      "recognize",
+      "prognosis",
+      "diagnosis",
+      "agnostic"
+    ]
+  },
+  {
+    "affix": "COP, COPI",
+    "meaning": "plenty",
+    "type": "root",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "copious",
+      "cornucopia"
+    ]
+  },
+  {
+    "affix": "CORP",
+    "meaning": "body",
+    "type": "root",
+    "groups": [
+      "life-body"
+    ],
+    "examples": [
+      "corpulent",
+      "incorporate",
+      "corpse",
+      "corpus",
+      "corporeal"
+    ]
+  },
+  {
+    "affix": "CRED",
+    "meaning": "to believe, trust",
+    "type": "root",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "credulous",
+      "incredulous",
+      "credence",
+      "credulity",
+      "discredit",
+      "credibility",
+      "creditable"
+    ]
+  },
+  {
+    "affix": "CUR, COUR",
+    "meaning": "to run, flow",
+    "type": "root",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "cursory",
+      "discourse",
+      "incur",
+      "concurrent",
+      "recur",
+      "excursion",
+      "courier"
+    ]
+  },
+  {
+    "affix": "DICT",
+    "meaning": "to say, declare",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "dictatorial",
+      "edict",
+      "malediction",
+      "contradict",
+      "verdict",
+      "benediction",
+      "indict",
+      "vindictive"
+    ]
+  },
+  {
+    "affix": "DOC, DOG",
+    "meaning": "to teach, belief",
+    "type": "root",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "docile",
+      "doctrine",
+      "dogmatic",
+      "dogma",
+      "orthodox",
+      "unorthodox",
+      "indoctrinate"
+    ]
+  },
+  {
+    "affix": "DOM",
+    "meaning": "master, rule, house",
+    "type": "root",
+    "groups": [
+      "law-power"
+    ],
+    "examples": [
+      "dominant",
+      "domineer",
+      "indomitable",
+      "predominant",
+      "domain",
+      "condominium"
+    ]
+  },
+  {
+    "affix": "DON, DAT",
+    "meaning": "to give",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "benevolent",
+      "donate",
+      "condone",
+      "pardon",
+      "anecdote",
+      "antidote"
+    ]
+  },
+  {
+    "affix": "DUB",
+    "meaning": "to doubt",
+    "type": "root",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "dubious",
+      "indubitable",
+      "dubiety"
+    ]
+  },
+  {
+    "affix": "DUC, DUCT",
+    "meaning": "to lead",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "induce",
+      "seduce",
+      "conducive",
+      "deductive",
+      "abduct",
+      "productive",
+      "reductive",
+      "aqueduct"
+    ]
+  },
+  {
+    "affix": "FAC, FEC, FIC",
+    "meaning": "to make, do",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "proficient",
+      "deficient",
+      "artifice",
+      "superficial",
+      "facile",
+      "benefactor",
+      "malefactor"
+    ]
+  },
+  {
+    "affix": "FAL, FALS",
+    "meaning": "to deceive, false",
+    "type": "root",
+    "groups": [
+      "good-bad"
+    ],
+    "examples": [
+      "fallacious",
+      "fallible",
+      "infallible",
+      "falsify",
+      "default",
+      "fault"
+    ]
+  },
+  {
+    "affix": "FERV",
+    "meaning": "to boil, glow",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "fervent",
+      "fervid",
+      "fervency",
+      "effervesce"
+    ]
+  },
+  {
+    "affix": "FID",
+    "meaning": "faith, trust",
+    "type": "root",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "fidelity",
+      "perfidious",
+      "diffident",
+      "infidel",
+      "fiduciary",
+      "bona fide",
+      "confident"
+    ]
+  },
+  {
+    "affix": "FIN",
+    "meaning": "end, limit",
+    "type": "root",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "finite",
+      "definitive",
+      "affinity",
+      "infinite",
+      "confine",
+      "finesse",
+      "final"
+    ]
+  },
+  {
+    "affix": "FLECT, FLEX",
+    "meaning": "to bend",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "inflect",
+      "deflect",
+      "genuflect",
+      "reflect",
+      "reflex",
+      "flexible",
+      "inflexible"
+    ]
+  },
+  {
+    "affix": "FORT",
+    "meaning": "strong",
+    "type": "root",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "fortitude",
+      "fortify",
+      "comfort",
+      "effort",
+      "forte",
+      "infortune",
+      "afford"
+    ]
+  },
+  {
+    "affix": "FUSE, FUS",
+    "meaning": "to pour, melt",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "diffuse",
+      "effusive",
+      "profuse",
+      "infuse",
+      "suffuse",
+      "transfuse",
+      "confuse",
+      "profusion"
+    ]
+  },
+  {
+    "affix": "GEN",
+    "meaning": "birth, race, kind",
+    "type": "root",
+    "groups": [
+      "life-body"
+    ],
+    "examples": [
+      "indigenous",
+      "ingenuous",
+      "disingenuous",
+      "congenial",
+      "progenitor",
+      "benign",
+      "genesis",
+      "genre"
+    ]
+  },
+  {
+    "affix": "GRAD, GRESS",
+    "meaning": "to step, go",
+    "type": "root",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "gradual",
+      "degradation",
+      "egregious",
+      "transgress",
+      "digress",
+      "regress",
+      "progression"
+    ]
+  },
+  {
+    "affix": "GRAM, GRAPH",
+    "meaning": "to write",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "epigram",
+      "enigmatic",
+      "anagram",
+      "diagram",
+      "graphic",
+      "graphite",
+      "graffiti"
+    ]
+  },
+  {
+    "affix": "GRAT",
+    "meaning": "pleasing, thankful",
+    "type": "root",
+    "groups": [
+      "good-bad"
+    ],
+    "examples": [
+      "gratuitous",
+      "ingrate",
+      "ingratitude",
+      "gratify",
+      "grateful",
+      "gratification",
+      "gracious"
+    ]
+  },
+  {
+    "affix": "GREG",
+    "meaning": "group, flock",
+    "type": "root",
+    "groups": [
+      "together-apart"
+    ],
+    "examples": [
+      "gregarious",
+      "egregious",
+      "congregate",
+      "segregate",
+      "aggregate"
+    ]
+  },
+  {
+    "affix": "HER, HES",
+    "meaning": "to stick, cling",
+    "type": "root",
+    "groups": [
+      "together-apart"
+    ],
+    "examples": [
+      "inherent",
+      "adhere",
+      "coherent",
+      "incoherent",
+      "hesitant",
+      "adhesive",
+      "cohesion"
+    ]
+  },
+  {
+    "affix": "JUD, JUR, JUS",
+    "meaning": "law, right",
+    "type": "root",
+    "groups": [
+      "law-power"
+    ],
+    "examples": [
+      "judicious",
+      "adjudicate",
+      "jurisprudence",
+      "perjury",
+      "abjure",
+      "conjure",
+      "injure",
+      "justice"
+    ]
+  },
+  {
+    "affix": "JECT",
+    "meaning": "to throw",
+    "type": "root",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "conjecture",
+      "abject",
+      "dejected",
+      "subjugate",
+      "project",
+      "eject",
+      "trajectory",
+      "inject",
+      "interject"
+    ]
+  },
+  {
+    "affix": "LEG, LIG, LECT",
+    "meaning": "to choose, read, gather",
+    "type": "root",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "diligent",
+      "negligent",
+      "intelligent",
+      "elect",
+      "eclectic",
+      "predilection",
+      "select",
+      "neglect"
+    ]
+  },
+  {
+    "affix": "LEV",
+    "meaning": "to raise, lighten",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "alleviate",
+      "levity",
+      "elevate",
+      "relevant",
+      "relieve",
+      "lever"
+    ]
+  },
+  {
+    "affix": "LOG, LOQU",
+    "meaning": "to speak",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "loquacious",
+      "eloquent",
+      "colloquial",
+      "grandiloquent",
+      "soliloquy",
+      "eulogy",
+      "prologue",
+      "catalog"
+    ]
+  },
+  {
+    "affix": "LUC, LUX, LUMIN",
+    "meaning": "light",
+    "type": "root",
+    "groups": [
+      "light"
+    ],
+    "examples": [
+      "lucid",
+      "elucidate",
+      "translucent",
+      "illuminate",
+      "luminary",
+      "luminous",
+      "pellucid",
+      "lackluster"
+    ]
+  },
+  {
+    "affix": "LUD, LUS",
+    "meaning": "to play, deceive",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "elusive",
+      "illusion",
+      "allude",
+      "delude",
+      "collusion",
+      "ludicrous",
+      "delusion",
+      "illusory"
+    ]
+  },
+  {
+    "affix": "MAG, MAX, MAGN",
+    "meaning": "great, large",
+    "type": "root",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "magnanimous",
+      "magnitude",
+      "magnify",
+      "magnificent",
+      "maxim",
+      "magnate",
+      "majestic"
+    ]
+  },
+  {
+    "affix": "MAL",
+    "meaning": "bad, evil",
+    "type": "root",
+    "groups": [
+      "good-bad"
+    ],
+    "examples": [
+      "malevolent",
+      "malicious",
+      "malignant",
+      "malign",
+      "malice",
+      "malediction",
+      "malefactor"
+    ]
+  },
+  {
+    "affix": "MAN",
+    "meaning": "hand",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "manifest",
+      "manipulate",
+      "maneuver",
+      "manuscript",
+      "mandate",
+      "emancipate",
+      "manacle"
+    ]
+  },
+  {
+    "affix": "MED",
+    "meaning": "middle",
+    "type": "root",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "mediocre",
+      "mediate",
+      "medley",
+      "medieval",
+      "median",
+      "mediate",
+      "intermediate"
+    ]
+  },
+  {
+    "affix": "MENT",
+    "meaning": "mind",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "demented",
+      "mental",
+      "vehement",
+      "ferment",
+      "comment",
+      "mentality"
+    ]
+  },
+  {
+    "affix": "MIT, MIS",
+    "meaning": "to send",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "intermittent",
+      "remit",
+      "transmit",
+      "emissary",
+      "premise",
+      "dismiss",
+      "submit",
+      "emit",
+      "commit"
+    ]
+  },
+  {
+    "affix": "MOD, MODUS",
+    "meaning": "manner, measure",
+    "type": "root",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "modest",
+      "moderate",
+      "commodity",
+      "accommodate",
+      "modicum",
+      "moody",
+      "model"
+    ]
+  },
+  {
+    "affix": "MON",
+    "meaning": "to warn, advise",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "admonish",
+      "monitor",
+      "premonition",
+      "remonstrate",
+      "summon"
+    ]
+  },
+  {
+    "affix": "MORPH",
+    "meaning": "form, shape",
+    "type": "root",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "amorphous",
+      "metamorphosis",
+      "polymorphous",
+      "anthropomorphic"
+    ]
+  },
+  {
+    "affix": "MORT",
+    "meaning": "death",
+    "type": "root",
+    "groups": [
+      "life-body"
+    ],
+    "examples": [
+      "moribund",
+      "morbid",
+      "immortal",
+      "mortify",
+      "mortal",
+      "mortality",
+      "morose"
+    ]
+  },
+  {
+    "affix": "MUT",
+    "meaning": "to change",
+    "type": "root",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "mutable",
+      "immutable",
+      "transmute",
+      "permutation",
+      "commute",
+      "mutate",
+      "mutation"
+    ]
+  },
+  {
+    "affix": "NAT, NAS",
+    "meaning": "born, produced",
+    "type": "root",
+    "groups": [
+      "life-body",
+      "time"
+    ],
+    "examples": [
+      "innate",
+      "nascent",
+      "renaissance",
+      "naive",
+      "naive",
+      "cognate",
+      "nature"
+    ]
+  },
+  {
+    "affix": "NEG",
+    "meaning": "to deny, negate",
+    "type": "root",
+    "groups": [
+      "negation"
+    ],
+    "examples": [
+      "negate",
+      "negligent",
+      "negligence",
+      "renegade",
+      "renege",
+      "abnegate"
+    ]
+  },
+  {
+    "affix": "NOM, ONYM",
+    "meaning": "name, law",
+    "type": "root",
+    "groups": [
+      "speech",
+      "law-power"
+    ],
+    "examples": [
+      "nominal",
+      "nomenclature",
+      "anonymous",
+      "synonym",
+      "pseudonym",
+      "autonomy",
+      "misnomer"
+    ]
+  },
+  {
+    "affix": "NOV",
+    "meaning": "new",
+    "type": "root",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "novel",
+      "novelty",
+      "innovate",
+      "novice",
+      "renovate",
+      "neophyte"
+    ]
+  },
+  {
+    "affix": "ORD",
+    "meaning": "order",
+    "type": "root",
+    "groups": [
+      "law-power"
+    ],
+    "examples": [
+      "ordain",
+      "inordinate",
+      "subordinate",
+      "extraordinary",
+      "orderly",
+      "coordinate"
+    ]
+  },
+  {
+    "affix": "PAC, PEA",
+    "meaning": "peace",
+    "type": "root",
+    "groups": [
+      "good-bad"
+    ],
+    "examples": [
+      "placate",
+      "pacify",
+      "placid",
+      "appease",
+      "pacific",
+      "pacifist",
+      "implacable"
+    ]
+  },
+  {
+    "affix": "PAR",
+    "meaning": "equal",
+    "type": "root",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "parity",
+      "disparate",
+      "comparable",
+      "disparage",
+      "impartial",
+      "apparent"
+    ]
+  },
+  {
+    "affix": "PATH, PASS",
+    "meaning": "feeling, suffering",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "empathy",
+      "antipathy",
+      "apathy",
+      "sympathy",
+      "pathetic",
+      "impassive",
+      "dispassionate",
+      "pathos"
+    ]
+  },
+  {
+    "affix": "PED",
+    "meaning": "child; foot",
+    "type": "root",
+    "groups": [
+      "knowledge",
+      "movement"
+    ],
+    "examples": [
+      "pedant",
+      "pedantic",
+      "pedagogy",
+      "expedite",
+      "expedient",
+      "impede",
+      "pedestrian"
+    ]
+  },
+  {
+    "affix": "PEN",
+    "meaning": "punishment; almost",
+    "type": "root",
+    "groups": [
+      "law-power"
+    ],
+    "examples": [
+      "penal",
+      "penalize",
+      "repent",
+      "impunity",
+      "penitent",
+      "penury"
+    ]
+  },
+  {
+    "affix": "PLI, PLEX",
+    "meaning": "to fold, weave",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "duplicity",
+      "complicit",
+      "implicit",
+      "explicit",
+      "supplicant",
+      "supplicate",
+      "perplexed",
+      "complex"
+    ]
+  },
+  {
+    "affix": "PLAC",
+    "meaning": "to please, calm",
+    "type": "root",
+    "groups": [
+      "good-bad",
+      "feeling"
+    ],
+    "examples": [
+      "placate",
+      "complacent",
+      "implacable",
+      "placid",
+      "complaisant",
+      "placebo"
+    ]
+  },
+  {
+    "affix": "PON, POS",
+    "meaning": "to place, put",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "proponent",
+      "opponent",
+      "depose",
+      "juxtapose",
+      "exponent",
+      "impose",
+      "composure",
+      "transpose"
+    ]
+  },
+  {
+    "affix": "POT",
+    "meaning": "power",
+    "type": "root",
+    "groups": [
+      "law-power"
+    ],
+    "examples": [
+      "potent",
+      "impotent",
+      "omnipotent",
+      "potential",
+      "potentate",
+      "despot"
+    ]
+  },
+  {
+    "affix": "PROB, PROV",
+    "meaning": "to test, prove",
+    "type": "root",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "probity",
+      "approbation",
+      "reprobate",
+      "reprove",
+      "provenance",
+      "improvise",
+      "probe"
+    ]
+  },
+  {
+    "affix": "PROP",
+    "meaning": "one's own",
+    "type": "root",
+    "groups": [
+      "law-power"
+    ],
+    "examples": [
+      "propriety",
+      "expropriate",
+      "appropriate",
+      "improper",
+      "property",
+      "proprietor"
+    ]
+  },
+  {
+    "affix": "PUG, PUGN",
+    "meaning": "to fight",
+    "type": "root",
+    "groups": [
+      "good-bad"
+    ],
+    "examples": [
+      "pugnacious",
+      "impugn",
+      "repugnant",
+      "inexpugnable",
+      "pugilism"
+    ]
+  },
+  {
+    "affix": "PUT",
+    "meaning": "to think, reckon",
+    "type": "root",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "impute",
+      "repute",
+      "disrepute",
+      "putative",
+      "compute",
+      "dispute",
+      "reputation"
+    ]
+  },
+  {
+    "affix": "QUER, QUIS",
+    "meaning": "to ask, seek",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "query",
+      "inquisitive",
+      "inquisition",
+      "exquisite",
+      "acquire",
+      "conquest",
+      "request"
+    ]
+  },
+  {
+    "affix": "RECT",
+    "meaning": "straight, right",
+    "type": "root",
+    "groups": [
+      "law-power",
+      "good-bad"
+    ],
+    "examples": [
+      "rectify",
+      "rectitude",
+      "erect",
+      "direct",
+      "correct",
+      "incorrigible"
+    ]
+  },
+  {
+    "affix": "REG",
+    "meaning": "to rule, guide",
+    "type": "root",
+    "groups": [
+      "law-power"
+    ],
+    "examples": [
+      "regime",
+      "regal",
+      "regulate",
+      "egregious",
+      "interregnum",
+      "delegate",
+      "relegate"
+    ]
+  },
+  {
+    "affix": "RID, RIS",
+    "meaning": "to laugh",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "ridicule",
+      "deride",
+      "risible",
+      "derision",
+      "absurd",
+      "sardonic"
+    ]
+  },
+  {
+    "affix": "ROG",
+    "meaning": "to ask",
+    "type": "root",
+    "groups": [
+      "speech",
+      "law-power"
+    ],
+    "examples": [
+      "interrogate",
+      "arrogant",
+      "abrogate",
+      "prerogative",
+      "derogatory",
+      "surrogate",
+      "arrogate"
+    ]
+  },
+  {
+    "affix": "RUPT",
+    "meaning": "to break",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "rupture",
+      "abrupt",
+      "disrupt",
+      "corrupt",
+      "erupt",
+      "incorruptible",
+      "bankrupt",
+      "irrupt"
+    ]
+  },
+  {
+    "affix": "SAC, SANCT",
+    "meaning": "holy",
+    "type": "root",
+    "groups": [
+      "law-power",
+      "good-bad"
+    ],
+    "examples": [
+      "sacrosanct",
+      "sanctimonious",
+      "desecrate",
+      "sanctuary",
+      "sacrilege",
+      "inviolate"
+    ]
+  },
+  {
+    "affix": "SAT, SATIS",
+    "meaning": "enough",
+    "type": "root",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "satiate",
+      "insatiable",
+      "saturate",
+      "satisfy",
+      "satiable",
+      "satiety"
+    ]
+  },
+  {
+    "affix": "SEC, SEQU",
+    "meaning": "to follow",
+    "type": "root",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "obsequious",
+      "subsequent",
+      "consecutive",
+      "sequence",
+      "consequence",
+      "sequel",
+      "non sequitur"
+    ]
+  },
+  {
+    "affix": "SENS, SENT",
+    "meaning": "to feel, perceive",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "sentient",
+      "sentimental",
+      "insensible",
+      "dissent",
+      "assent",
+      "resent",
+      "consent",
+      "sensitivity"
+    ]
+  },
+  {
+    "affix": "SIMIL, SIMUL",
+    "meaning": "like, same",
+    "type": "root",
+    "groups": [
+      "together-apart"
+    ],
+    "examples": [
+      "simulate",
+      "dissemble",
+      "facsimile",
+      "assimilate",
+      "simultaneous",
+      "similitude",
+      "verisimilitude"
+    ]
+  },
+  {
+    "affix": "SOL",
+    "meaning": "alone, comfort",
+    "type": "root",
+    "groups": [
+      "together-apart",
+      "feeling"
+    ],
+    "examples": [
+      "solitary",
+      "soliloquy",
+      "desolate",
+      "consolation",
+      "inconsolable",
+      "sole"
+    ]
+  },
+  {
+    "affix": "SOLV, SOLUT",
+    "meaning": "to loosen, free",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "resolute",
+      "dissolve",
+      "absolve",
+      "irresolute",
+      "desolate",
+      "resolution",
+      "dissolution"
+    ]
+  },
+  {
+    "affix": "SON",
+    "meaning": "sound",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "resonant",
+      "sonorous",
+      "dissonance",
+      "consonance",
+      "unison",
+      "assonance",
+      "sonic"
+    ]
+  },
+  {
+    "affix": "SPEC, SPECT",
+    "meaning": "to look, see",
+    "type": "root",
+    "groups": [
+      "knowledge",
+      "light"
+    ],
+    "examples": [
+      "specious",
+      "circumspect",
+      "perspicacious",
+      "introspective",
+      "retrospect",
+      "conspicuous",
+      "auspicious"
+    ]
+  },
+  {
+    "affix": "SPIR",
+    "meaning": "to breathe",
+    "type": "root",
+    "groups": [
+      "life-body"
+    ],
+    "examples": [
+      "aspire",
+      "inspire",
+      "perspire",
+      "respire",
+      "conspire",
+      "transpire",
+      "expire",
+      "dispirited"
+    ]
+  },
+  {
+    "affix": "STRICT, STRAIN",
+    "meaning": "to bind, tighten",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "stringent",
+      "restrain",
+      "constrain",
+      "restrict",
+      "constrict",
+      "stricture",
+      "district"
+    ]
+  },
+  {
+    "affix": "STRUCT",
+    "meaning": "to build",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "obstruct",
+      "destruction",
+      "construe",
+      "infrastructure",
+      "reconstruct",
+      "constrict",
+      "instructive"
+    ]
+  },
+  {
+    "affix": "TACT, TANG",
+    "meaning": "to touch",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "tactful",
+      "tactile",
+      "intangible",
+      "tangent",
+      "tangible",
+      "intact",
+      "contact",
+      "tact"
+    ]
+  },
+  {
+    "affix": "TEN, TAIN",
+    "meaning": "to hold",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "tenacious",
+      "pertinacious",
+      "abstain",
+      "retain",
+      "maintain",
+      "tenable",
+      "untenable",
+      "tenuous",
+      "contentious"
+    ]
+  },
+  {
+    "affix": "TEND, TENS",
+    "meaning": "to stretch",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "portend",
+      "contentious",
+      "distend",
+      "pretend",
+      "tenuous",
+      "extend",
+      "extensive",
+      "contend"
+    ]
+  },
+  {
+    "affix": "TER, TERR",
+    "meaning": "earth, land",
+    "type": "root",
+    "groups": [
+      "life-body"
+    ],
+    "examples": [
+      "territory",
+      "terrain",
+      "terrestrial",
+      "subterranean",
+      "inter",
+      "disinter",
+      "extraterrestrial"
+    ]
+  },
+  {
+    "affix": "THESIS, THET",
+    "meaning": "to place, propose",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "antithesis",
+      "hypothesis",
+      "synthesis",
+      "parenthetical",
+      "anathema",
+      "epithet"
+    ]
+  },
+  {
+    "affix": "TIM",
+    "meaning": "fear",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "timid",
+      "timorous",
+      "intimidate",
+      "pusillanimous"
+    ]
+  },
+  {
+    "affix": "TORT",
+    "meaning": "to twist",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "contort",
+      "distort",
+      "extort",
+      "tortuous",
+      "torturous",
+      "retort",
+      "contortion"
+    ]
+  },
+  {
+    "affix": "TRACT",
+    "meaning": "to pull, draw",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "intractable",
+      "tractable",
+      "protract",
+      "distract",
+      "contract",
+      "detract",
+      "abstract",
+      "retract"
+    ]
+  },
+  {
+    "affix": "TREM",
+    "meaning": "to shake, fear",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "tremble",
+      "tremendous",
+      "tremor",
+      "trepidation",
+      "tremulous",
+      "intrepid"
+    ]
+  },
+  {
+    "affix": "TURB",
+    "meaning": "to disturb",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "turbulent",
+      "disturb",
+      "perturb",
+      "turbid",
+      "imperturbable",
+      "perturbation"
+    ]
+  },
+  {
+    "affix": "UMBR",
+    "meaning": "shade, shadow",
+    "type": "root",
+    "groups": [
+      "light"
+    ],
+    "examples": [
+      "umbrage",
+      "adumbrate",
+      "penumbra",
+      "sombrero",
+      "somber"
+    ]
+  },
+  {
+    "affix": "URB",
+    "meaning": "city",
+    "type": "root",
+    "groups": [
+      "together-apart"
+    ],
+    "examples": [
+      "urbane",
+      "suburban",
+      "urbanity",
+      "exurban"
+    ]
+  },
+  {
+    "affix": "VAC",
+    "meaning": "empty",
+    "type": "root",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "vacuous",
+      "evacuate",
+      "vacant",
+      "vacuum",
+      "evasive",
+      "evasion",
+      "evade"
+    ]
+  },
+  {
+    "affix": "VEN, VENT",
+    "meaning": "to come",
+    "type": "root",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "advent",
+      "convention",
+      "intervene",
+      "circumvent",
+      "contravene",
+      "eventual",
+      "provenance"
+    ]
+  },
+  {
+    "affix": "VER",
+    "meaning": "truth",
+    "type": "root",
+    "groups": [
+      "knowledge"
+    ],
+    "examples": [
+      "veracious",
+      "verisimilitude",
+      "verity",
+      "veracity",
+      "aver",
+      "verdict",
+      "verify",
+      "avert"
+    ]
+  },
+  {
+    "affix": "VERB",
+    "meaning": "word",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "verbose",
+      "verbatim",
+      "verbosity",
+      "proverb",
+      "reverberate"
+    ]
+  },
+  {
+    "affix": "VERS, VERT",
+    "meaning": "to turn",
+    "type": "root",
+    "groups": [
+      "movement"
+    ],
+    "examples": [
+      "averse",
+      "avert",
+      "adversary",
+      "introvert",
+      "extrovert",
+      "subvert",
+      "revert",
+      "divert",
+      "pervert",
+      "versatile"
+    ]
+  },
+  {
+    "affix": "VID, VIS",
+    "meaning": "to see",
+    "type": "root",
+    "groups": [
+      "knowledge",
+      "light"
+    ],
+    "examples": [
+      "evident",
+      "invidious",
+      "visionary",
+      "vista",
+      "supervise",
+      "revise",
+      "improvise",
+      "envisage"
+    ]
+  },
+  {
+    "affix": "VIG",
+    "meaning": "lively, alert",
+    "type": "root",
+    "groups": [
+      "life-body"
+    ],
+    "examples": [
+      "vigilant",
+      "vigor",
+      "invigorate",
+      "vigorous",
+      "invigilate"
+    ]
+  },
+  {
+    "affix": "VIT, VIV",
+    "meaning": "life",
+    "type": "root",
+    "groups": [
+      "life-body"
+    ],
+    "examples": [
+      "vivacious",
+      "convivial",
+      "revive",
+      "vivid",
+      "vital",
+      "vitality",
+      "vituperate"
+    ]
+  },
+  {
+    "affix": "VOC, VOK",
+    "meaning": "to call, voice",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "vociferous",
+      "evoke",
+      "invoke",
+      "provoke",
+      "revoke",
+      "advocate",
+      "equivocate",
+      "irrevocable"
+    ]
+  },
+  {
+    "affix": "VOL",
+    "meaning": "will, wish",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "benevolent",
+      "malevolent",
+      "volunteer",
+      "volition",
+      "involuntary",
+      "benevolence"
+    ]
+  },
+  {
+    "affix": "VULG",
+    "meaning": "common, public",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "divulge",
+      "vulgar",
+      "promulgate",
+      "vulgarity"
+    ]
+  },
+  {
+    "affix": "COSM",
+    "meaning": "order, world",
+    "type": "root",
+    "groups": [
+      "law-power"
+    ],
+    "examples": [
+      "cosmos",
+      "cosmopolitan",
+      "microcosm",
+      "macrocosm"
+    ]
+  },
+  {
+    "affix": "CULP",
+    "meaning": "blame, fault",
+    "type": "root",
+    "groups": [
+      "law-power",
+      "good-bad"
+    ],
+    "examples": [
+      "culpable",
+      "exculpate",
+      "inculpate",
+      "culprit",
+      "mea culpa"
+    ]
+  },
+  {
+    "affix": "CHRON",
+    "meaning": "time",
+    "type": "root",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "anachronism",
+      "synchronize",
+      "chronicle",
+      "chronological",
+      "chronometer"
+    ]
+  },
+  {
+    "affix": "ACR",
+    "meaning": "sharp, bitter",
+    "type": "root",
+    "groups": [
+      "feeling"
+    ],
+    "examples": [
+      "acrimony",
+      "acrimonious",
+      "acrid",
+      "acerbic",
+      "exacerbate"
+    ]
+  },
+  {
+    "affix": "CLAIM, CLAM",
+    "meaning": "to cry out",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "clamor",
+      "declaim",
+      "exclaim",
+      "proclaim",
+      "reclaim",
+      "disclaim",
+      "acclamation"
+    ]
+  },
+  {
+    "affix": "SCRIB, SCRIPT",
+    "meaning": "to write",
+    "type": "root",
+    "groups": [
+      "speech"
+    ],
+    "examples": [
+      "prescribe",
+      "proscribe",
+      "circumscribe",
+      "inscription",
+      "manuscript",
+      "ascribe",
+      "nondescript"
+    ]
+  },
+  {
+    "affix": "multi-",
+    "meaning": "many",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "multifarious",
+      "multitudinous",
+      "multiple",
+      "multiply"
+    ]
+  },
+  {
+    "affix": "uni-",
+    "meaning": "one",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "uniform",
+      "unanimity",
+      "unique",
+      "unify",
+      "unilateral"
+    ]
+  },
+  {
+    "affix": "proto-",
+    "meaning": "first",
+    "type": "prefix",
+    "groups": [
+      "time"
+    ],
+    "examples": [
+      "prototype",
+      "protocol",
+      "protagonist",
+      "proton"
+    ]
+  },
+  {
+    "affix": "ultra-",
+    "meaning": "beyond, extreme",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "ultracrepidarian",
+      "ultraconservative",
+      "ulterior"
+    ]
+  },
+  {
+    "affix": "pan-",
+    "meaning": "all",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "panorama",
+      "panacea",
+      "pandemic",
+      "pandemonium",
+      "pantheon"
+    ]
+  },
+  {
+    "affix": "-cy",
+    "meaning": "state, quality",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "lunacy",
+      "fallacy",
+      "hypocrisy",
+      "aristocracy",
+      "complacency",
+      "reticency",
+      "idiocy"
+    ]
+  },
+  {
+    "affix": "-ful",
+    "meaning": "full of",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "fanciful",
+      "rueful",
+      "wrathful",
+      "baleful",
+      "doleful",
+      "willful",
+      "gleeful"
+    ]
+  },
+  {
+    "affix": "-ous",
+    "meaning": "having, full of",
+    "type": "suffix",
+    "groups": [
+      "states"
+    ],
+    "examples": [
+      "zealous",
+      "obsequious",
+      "surreptitious",
+      "meretricious",
+      "ominous",
+      "perfidious",
+      "nefarious"
+    ]
+  },
+  {
+    "affix": "poly-",
+    "meaning": "many",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "polysyllabic",
+      "polyglot",
+      "polytechnic",
+      "polygraph"
+    ]
+  },
+  {
+    "affix": "mono-",
+    "meaning": "one, single",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "monotonous",
+      "monologue",
+      "monopoly",
+      "monolithic"
+    ]
+  },
+  {
+    "affix": "equi-",
+    "meaning": "equal",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "equivocal",
+      "equanimity",
+      "equilibrium",
+      "equitable"
+    ]
+  },
+  {
+    "affix": "bi-",
+    "meaning": "two",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "bifurcate",
+      "bilateral",
+      "ambiguous",
+      "bipartisan"
+    ]
+  },
+  {
+    "affix": "semi-",
+    "meaning": "half, partly",
+    "type": "prefix",
+    "groups": [
+      "size"
+    ],
+    "examples": [
+      "seminal",
+      "semiconscious",
+      "semiotic"
+    ]
+  },
+  {
+    "affix": "ACT",
+    "meaning": "to do, drive",
+    "type": "root",
+    "groups": [
+      "actions"
+    ],
+    "examples": [
+      "enact",
+      "exact",
+      "proactive",
+      "interact",
+      "counteract",
+      "react"
+    ]
+  }
+]
